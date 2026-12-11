@@ -8,12 +8,12 @@ window.BOOKING_DATA = {
   "view": {
     "status": "proposal",
     "statusLabel": "Proposal",
-    "version": "v6",
-    "lastUpdated": "Nov 11, 2026",
+    "version": "v7",
+    "lastUpdated": "Dec 11, 2026",
     "photo": null,
     "orgName": "The Benjamin School",
     "dateLine": "April 15\u201316, 2027",
-    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:30 AM \u2013 6:15 PM",
+    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM",
     "programName": "Florida Keys Ocean Explorers Expedition",
     "summary": "A two-day marine science program for 90 students in Key Largo, organized into three cohorts that rotate through fish identification, a lionfish lesson, kayaking, snorkeling, an ecology hike and a coral nursery visit at REEF's Ocean Exploration Center, the MOTE Coral Nursery and Pennekamp Coral Reef State Park, with a whole-group night activity on Day 1.",
     "scheduleDraft": false,
@@ -28,42 +28,22 @@ window.BOOKING_DATA = {
       },
       {
         "title": "Coral Nursery Lesson at MOTE",
-        "text": "Students visit the MOTE coral nursery for a hands-on lesson on how corals are grown and restored, and how nursery work helps Florida Keys reefs recover.",
+        "text": "Students visit the MOTE coral nursery for a 45-minute lesson on how corals are grown and restored, followed by a 45-minute guided nursery tour showing how nursery work helps Florida Keys reefs recover.",
         "color": 3
       },
       {
-        "title": "Ecology Hike & Beach Time",
-        "text": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another.",
+        "title": "Snorkel Prep and Field Journal",
+        "text": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
+        "color": 5
+      },
+      {
+        "title": "Kayak Check-In",
+        "text": "Check in for the kayak tour, get fitted for life jackets, and hear the paddling safety briefing.",
         "color": 5
       },
       {
         "title": "Mangrove Kayak Tour",
         "text": "Students paddle double kayaks through Pennekamp's mangrove channels, learning how mangroves shelter young fish and protect the coast.",
-        "color": 5
-      },
-      {
-        "title": "Coral Reef Boat Snorkel",
-        "text": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
-        "color": 5
-      },
-      {
-        "title": "Night Activity: Human Impact Skits",
-        "text": "An evening activity for the whole group on how people affect the ocean, told through student skits.",
-        "color": 4
-      },
-      {
-        "title": "Coral Nursery Lesson at MOTE",
-        "text": "Students visit the MOTE coral nursery for a hands-on lesson on how corals are grown and restored, and how nursery work helps Florida Keys reefs recover.",
-        "color": 3
-      },
-      {
-        "title": "Ecology Hike & Beach Time",
-        "text": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another.",
-        "color": 5
-      },
-      {
-        "title": "Coral Reef Boat Snorkel",
-        "text": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
         "color": 5
       },
       {
@@ -72,13 +52,63 @@ window.BOOKING_DATA = {
         "color": 1
       },
       {
+        "title": "Coral Reef Boat Snorkel",
+        "text": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
+        "color": 5
+      },
+      {
+        "title": "Rinse Off",
+        "text": "Rinse off at the park showers after the kayak tour.",
+        "color": 5
+      },
+      {
+        "title": "Ecology Hike and Plankton Lab",
+        "text": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another, followed by a plankton lab: students collect plankton samples and examine them under microscopes.",
+        "color": 5
+      },
+      {
+        "title": "Night Activity: Human Impact Skits",
+        "text": "An evening activity for the whole group on how people affect the ocean, told through student skits.",
+        "color": 4
+      },
+      {
+        "title": "Snorkel Prep and Field Journal",
+        "text": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
+        "color": 5
+      },
+      {
+        "title": "Coral Nursery Lesson at MOTE",
+        "text": "Students visit the MOTE coral nursery for a 45-minute lesson on how corals are grown and restored, followed by a 45-minute guided nursery tour showing how nursery work helps Florida Keys reefs recover.",
+        "color": 3
+      },
+      {
+        "title": "Coral Reef Boat Snorkel",
+        "text": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
+        "color": 5
+      },
+      {
+        "title": "Kayak Check-In",
+        "text": "Check in for the kayak tour, get fitted for life jackets, and hear the paddling safety briefing.",
+        "color": 5
+      },
+      {
         "title": "Mangrove Kayak Tour",
         "text": "Students paddle double kayaks through Pennekamp's mangrove channels, learning how mangroves shelter young fish and protect the coast.",
         "color": 5
       },
       {
-        "title": "Beach Time & Snorkel Check-In",
-        "text": "Time to relax at the beach, rinse off at the park showers, and get ready for the ride back.",
+        "title": "Lionfish Lesson & Dissection",
+        "text": "Students investigate invasive lionfish through a guided dissection, looking at anatomy and adaptations and learning why lionfish are a conservation challenge for Florida Keys reefs.",
+        "color": 1
+      },
+      {
+        "title": "Rinse Off",
+        "text": "Rinse off at the park showers after the kayak tour.",
+        "color": 5
+      },
+      {
+        "title": "Ecology Hike and Plankton Lab",
+        "text": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another, followed by a plankton lab: students collect plankton samples and examine them under microscopes.",
         "color": 5
       }
     ],

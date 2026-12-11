@@ -8,12 +8,12 @@ window.BOOKING_DATA = {
   "view": {
     "status": "proposal",
     "statusLabel": "Proposal",
-    "version": "v6",
-    "lastUpdated": "Nov 11, 2026",
+    "version": "v7",
+    "lastUpdated": "Dec 11, 2026",
     "photo": null,
     "orgName": "The Benjamin School",
     "dateLine": "April 15\u201316, 2027",
-    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:30 AM \u2013 6:15 PM",
+    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM",
     "programName": "Florida Keys Ocean Explorers Expedition",
     "summary": "A two-day marine science program for 90 students in Key Largo, organized into three cohorts that rotate through fish identification, a lionfish lesson, kayaking, snorkeling, an ecology hike and a coral nursery visit at REEF's Ocean Exploration Center, the MOTE Coral Nursery and Pennekamp Coral Reef State Park, with a whole-group night activity on Day 1.",
     "scheduleDraft": false,
@@ -30,7 +30,7 @@ window.BOOKING_DATA = {
     "scheduleFormat": "rotation",
     "rotation": {
       "heading": "Three Cohorts, One Coordinated Schedule",
-      "intro": "Students will be divided into three cohorts. Cohorts rotate among Citizen Science & Fish Identification, Coral Nursery Lesson at MOTE, a scheduled lunch, a scheduled lunch, Ecology Hike & Beach Time, Mangrove Kayak Tour, Coral Reef Boat Snorkel, a scheduled break, Night Activity: Human Impact Skits, a scheduled break, Lionfish Lesson & Dissection, Beach Time & Snorkel Check-In, and a scheduled break. Activities run concurrently, so the schedule below shows where each cohort will be throughout the day.",
+      "intro": "Students will be divided into three cohorts. Cohorts rotate among Citizen Science & Fish Identification, Coral Nursery Lesson at MOTE, a scheduled lunch, a scheduled break, a scheduled break, Snorkel Prep and Field Journal, Kayak Check-In, Mangrove Kayak Tour, Lionfish Lesson & Dissection, Coral Reef Boat Snorkel, Rinse Off, Ecology Hike and Plankton Lab, a scheduled break, Night Activity: Human Impact Skits, a scheduled break, and a scheduled break. Activities run concurrently, so the schedule below shows where each cohort will be throughout the day.",
       "startTime": "07:00",
       "endTime": "21:00",
       "slotMinutes": 15,
@@ -81,22 +81,40 @@ window.BOOKING_DATA = {
           "countsAsActivity": false
         },
         {
-          "id": "lunch-pk",
-          "name": "Lunch at Pennekamp",
-          "short": "Lunch",
-          "location": "Pennekamp",
+          "id": "bus",
+          "name": "Bus 3 to REEF",
+          "short": "Bus",
+          "location": "School bus",
           "type": "meal",
-          "color": 5,
+          "color": 3,
           "countsAsActivity": false
         },
         {
-          "id": "ecology",
-          "name": "Ecology Hike & Beach Time",
-          "short": "Ecology",
+          "id": "transition",
+          "name": "Transition",
+          "short": "Transition",
+          "location": "REEF Ocean Exploration Center",
+          "type": "meal",
+          "color": 1,
+          "countsAsActivity": false
+        },
+        {
+          "id": "snk-check",
+          "name": "Snorkel Prep and Field Journal",
+          "short": "Snk Check",
           "location": "Pennekamp",
           "type": "experience",
           "color": 5,
           "countsAsActivity": true
+        },
+        {
+          "id": "kyk-check",
+          "name": "Kayak Check-In",
+          "short": "Kyk Check",
+          "location": "Pennekamp mangrove trails",
+          "type": "experience",
+          "color": 5,
+          "countsAsActivity": false
         },
         {
           "id": "kayak",
@@ -108,10 +126,37 @@ window.BOOKING_DATA = {
           "countsAsActivity": true
         },
         {
+          "id": "lionfish",
+          "name": "Lionfish Lesson & Dissection",
+          "short": "Lionfish",
+          "location": "REEF Ocean Exploration Center, Science Discovery Classroom",
+          "type": "experience",
+          "color": 1,
+          "countsAsActivity": true
+        },
+        {
           "id": "snorkel",
           "name": "Coral Reef Boat Snorkel",
           "short": "Snorkel",
           "location": "Pennekamp snorkel charter",
+          "type": "experience",
+          "color": 5,
+          "countsAsActivity": true
+        },
+        {
+          "id": "beach",
+          "name": "Rinse Off",
+          "short": "Beach",
+          "location": "Pennekamp beach and showers",
+          "type": "experience",
+          "color": 5,
+          "countsAsActivity": false
+        },
+        {
+          "id": "ecology",
+          "name": "Ecology Hike and Plankton Lab",
+          "short": "Ecology",
+          "location": "Pennekamp",
           "type": "experience",
           "color": 5,
           "countsAsActivity": true
@@ -144,24 +189,6 @@ window.BOOKING_DATA = {
           "countsAsActivity": false
         },
         {
-          "id": "lionfish",
-          "name": "Lionfish Lesson & Dissection",
-          "short": "Lionfish",
-          "location": "REEF Ocean Exploration Center",
-          "type": "experience",
-          "color": 1,
-          "countsAsActivity": true
-        },
-        {
-          "id": "beach",
-          "name": "Beach Time & Snorkel Check-In",
-          "short": "Beach",
-          "location": "Pennekamp beach and showers",
-          "type": "experience",
-          "color": 5,
-          "countsAsActivity": false
-        },
-        {
           "id": "dinner-pk",
           "name": "Dinner at Pennekamp",
           "short": "Dinner PK",
@@ -180,13 +207,6 @@ window.BOOKING_DATA = {
           "day": 1
         },
         {
-          "cohort": "B",
-          "station": "fish-id",
-          "start": "10:30",
-          "end": "12:00",
-          "day": 1
-        },
-        {
           "cohort": "C",
           "station": "mote",
           "start": "10:30",
@@ -194,44 +214,100 @@ window.BOOKING_DATA = {
           "day": 1
         },
         {
-          "cohort": "C",
+          "cohort": "B",
+          "station": "fish-id",
+          "start": "10:45",
+          "end": "12:15",
+          "day": 1
+        },
+        {
+          "cohort": "A",
           "station": "lunch",
           "start": "12:00",
           "end": "12:30",
           "day": 1
         },
         {
-          "cohort": "A",
+          "cohort": "C",
+          "station": "bus",
+          "start": "12:00",
+          "end": "12:15",
+          "day": 1
+        },
+        {
+          "cohort": "B",
+          "station": "transition",
+          "start": "12:15",
+          "end": "12:30",
+          "day": 1
+        },
+        {
+          "cohort": "C",
           "station": "lunch",
           "start": "12:15",
           "end": "12:45",
           "day": 1
         },
         {
+          "cohort": "A",
+          "station": "bus",
+          "start": "12:30",
+          "end": "12:45",
+          "day": 1
+        },
+        {
           "cohort": "B",
-          "station": "lunch-pk",
+          "station": "lunch",
           "start": "12:30",
           "end": "13:00",
           "day": 1
         },
         {
-          "cohort": "C",
-          "station": "fish-id",
-          "start": "12:30",
-          "end": "14:30",
+          "cohort": "A",
+          "station": "snk-check",
+          "start": "12:45",
+          "end": "14:45",
           "day": 1
         },
         {
-          "cohort": "A",
-          "station": "ecology",
+          "cohort": "C",
+          "station": "fish-id",
           "start": "12:45",
-          "end": "15:00",
+          "end": "14:15",
+          "day": 1
+        },
+        {
+          "cohort": "B",
+          "station": "bus",
+          "start": "13:00",
+          "end": "13:15",
+          "day": 1
+        },
+        {
+          "cohort": "B",
+          "station": "kyk-check",
+          "start": "13:15",
+          "end": "13:30",
           "day": 1
         },
         {
           "cohort": "B",
           "station": "kayak",
-          "start": "13:00",
+          "start": "13:30",
+          "end": "15:30",
+          "day": 1
+        },
+        {
+          "cohort": "C",
+          "station": "lionfish",
+          "start": "14:15",
+          "end": "15:45",
+          "day": 1
+        },
+        {
+          "cohort": "A",
+          "station": "snk-check",
+          "start": "14:45",
           "end": "15:00",
           "day": 1
         },
@@ -244,114 +320,289 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "B",
-          "station": "mote",
-          "start": "15:00",
-          "end": "17:00",
+          "station": "beach",
+          "start": "15:30",
+          "end": "15:45",
+          "day": 1
+        },
+        {
+          "cohort": "B",
+          "station": "bus",
+          "start": "15:45",
+          "end": "16:00",
           "day": 1
         },
         {
           "cohort": "C",
-          "station": "kayak",
-          "start": "15:00",
-          "end": "17:00",
+          "station": "bus",
+          "start": "15:45",
+          "end": "16:00",
           "day": 1
         },
         {
-          "cohort": "A",
-          "station": "mote",
-          "start": "08:30",
-          "end": "10:30",
-          "day": 2
+          "cohort": "B",
+          "station": "lionfish",
+          "start": "16:00",
+          "end": "17:30",
+          "day": 1
         },
         {
           "cohort": "C",
           "station": "ecology",
-          "start": "08:30",
-          "end": "11:00",
+          "start": "16:00",
+          "end": "18:00",
+          "day": 1
+        },
+        {
+          "cohort": "A",
+          "station": "bus",
+          "start": "17:30",
+          "end": "17:45",
+          "day": 1
+        },
+        {
+          "cohort": "B",
+          "station": "snk-check",
+          "start": "17:30",
+          "end": "18:00",
+          "day": 1
+        },
+        {
+          "cohort": "B",
+          "station": "bus",
+          "start": "18:00",
+          "end": "18:15",
+          "day": 1
+        },
+        {
+          "cohort": "C",
+          "station": "bus",
+          "start": "18:00",
+          "end": "18:15",
+          "day": 1
+        },
+        {
+          "cohort": "B",
+          "station": "bus",
+          "start": "08:45",
+          "end": "09:00",
+          "day": 2
+        },
+        {
+          "cohort": "A",
+          "station": "bus",
+          "start": "09:00",
+          "end": "09:15",
+          "day": 2
+        },
+        {
+          "cohort": "B",
+          "station": "snk-check",
+          "start": "09:00",
+          "end": "09:15",
+          "day": 2
+        },
+        {
+          "cohort": "C",
+          "station": "bus",
+          "start": "09:00",
+          "end": "09:15",
+          "day": 2
+        },
+        {
+          "cohort": "A",
+          "station": "mote",
+          "start": "09:15",
+          "end": "10:45",
           "day": 2
         },
         {
           "cohort": "B",
           "station": "snorkel",
-          "start": "08:45",
+          "start": "09:15",
+          "end": "11:45",
+          "day": 2
+        },
+        {
+          "cohort": "C",
+          "station": "kyk-check",
+          "start": "09:15",
+          "end": "09:30",
+          "day": 2
+        },
+        {
+          "cohort": "C",
+          "station": "kayak",
+          "start": "09:30",
           "end": "11:30",
           "day": 2
         },
         {
           "cohort": "A",
+          "station": "bus",
+          "start": "10:45",
+          "end": "11:00",
+          "day": 2
+        },
+        {
+          "cohort": "A",
           "station": "lionfish",
           "start": "11:00",
+          "end": "12:30",
+          "day": 2
+        },
+        {
+          "cohort": "C",
+          "station": "beach",
+          "start": "11:30",
+          "end": "11:45",
+          "day": 2
+        },
+        {
+          "cohort": "B",
+          "station": "bus",
+          "start": "11:45",
           "end": "12:00",
           "day": 2
         },
         {
           "cohort": "C",
-          "station": "lionfish",
-          "start": "11:00",
+          "station": "bus",
+          "start": "11:45",
           "end": "12:00",
           "day": 2
         },
         {
-          "cohort": "A",
+          "cohort": "B",
+          "station": "transition",
+          "start": "12:00",
+          "end": "12:15",
+          "day": 2
+        },
+        {
+          "cohort": "C",
           "station": "lunch",
           "start": "12:00",
-          "end": "12:45",
+          "end": "12:30",
           "day": 2
         },
         {
           "cohort": "B",
           "station": "lunch",
-          "start": "12:00",
+          "start": "12:15",
           "end": "12:45",
           "day": 2
         },
         {
-          "cohort": "C",
+          "cohort": "A",
           "station": "lunch",
-          "start": "12:00",
+          "start": "12:30",
+          "end": "13:00",
+          "day": 2
+        },
+        {
+          "cohort": "C",
+          "station": "bus",
+          "start": "12:30",
           "end": "12:45",
+          "day": 2
+        },
+        {
+          "cohort": "B",
+          "station": "bus",
+          "start": "12:45",
+          "end": "13:00",
+          "day": 2
+        },
+        {
+          "cohort": "C",
+          "station": "snk-check",
+          "start": "12:45",
+          "end": "14:15",
+          "day": 2
+        },
+        {
+          "cohort": "A",
+          "station": "bus",
+          "start": "13:00",
+          "end": "13:15",
+          "day": 2
+        },
+        {
+          "cohort": "B",
+          "station": "mote",
+          "start": "13:00",
+          "end": "14:30",
+          "day": 2
+        },
+        {
+          "cohort": "A",
+          "station": "kyk-check",
+          "start": "13:15",
+          "end": "13:30",
           "day": 2
         },
         {
           "cohort": "A",
           "station": "kayak",
-          "start": "13:00",
-          "end": "15:00",
-          "day": 2
-        },
-        {
-          "cohort": "B",
-          "station": "lionfish",
-          "start": "13:00",
+          "start": "13:30",
           "end": "15:30",
           "day": 2
         },
         {
           "cohort": "C",
-          "station": "beach",
-          "start": "13:00",
-          "end": "15:00",
+          "station": "snk-check",
+          "start": "14:15",
+          "end": "14:30",
           "day": 2
         },
         {
-          "cohort": "A",
-          "station": "beach",
-          "start": "15:00",
-          "end": "17:00",
+          "cohort": "B",
+          "station": "bus",
+          "start": "14:30",
+          "end": "14:45",
           "day": 2
         },
         {
           "cohort": "C",
           "station": "snorkel",
-          "start": "15:00",
-          "end": "17:30",
+          "start": "14:30",
+          "end": "17:00",
           "day": 2
         },
         {
           "cohort": "B",
           "station": "ecology",
+          "start": "14:45",
+          "end": "16:45",
+          "day": 2
+        },
+        {
+          "cohort": "A",
+          "station": "beach",
           "start": "15:30",
-          "end": "17:00",
+          "end": "15:45",
+          "day": 2
+        },
+        {
+          "cohort": "A",
+          "station": "ecology",
+          "start": "15:45",
+          "end": "17:45",
+          "day": 2
+        },
+        {
+          "cohort": "B",
+          "station": "beach",
+          "start": "16:45",
+          "end": "17:45",
+          "day": 2
+        },
+        {
+          "cohort": "C",
+          "station": "beach",
+          "start": "17:00",
+          "end": "17:45",
           "day": 2
         }
       ],
@@ -399,13 +650,13 @@ window.BOOKING_DATA = {
         },
         {
           "station": "dinner-pk",
-          "start": "17:30",
-          "end": "18:15",
+          "start": "17:45",
+          "end": "18:30",
           "day": 2
         }
       ],
       "departure": {
-        "time": "18:15",
+        "time": "18:30",
         "label": "Departure",
         "note": ""
       },
@@ -420,9 +671,9 @@ window.BOOKING_DATA = {
           "day": 2,
           "label": "Day 2",
           "startTime": "07:00",
-          "endTime": "18:15",
+          "endTime": "18:30",
           "departure": {
-            "time": "18:15",
+            "time": "18:30",
             "label": "Departure",
             "note": ""
           }
@@ -445,7 +696,7 @@ window.BOOKING_DATA = {
             "tag": "Citizen Science",
             "title": "Citizen Science & Fish Identification",
             "description": "Students learn how REEF's volunteer divers and snorkelers identify fish and record what they see, then practice the same identification and survey skills used in REEF's Volunteer Fish Survey Project.",
-            "when": "Cohorts A & B: 10:30 AM\u201312:00 PM \u00b7 Cohort C: 12:30\u20132:30 PM",
+            "when": "Cohort A: 10:30 AM\u201312:00 PM \u00b7 Cohort B: 10:45 AM\u201312:15 PM \u00b7 Cohort C: 12:45\u20132:15 PM",
             "color": 1,
             "location": "REEF Ocean Exploration Center"
           },
@@ -453,8 +704,8 @@ window.BOOKING_DATA = {
             "station": "mote",
             "tag": "Field Experience",
             "title": "Coral Nursery Lesson at MOTE",
-            "description": "Students visit the MOTE coral nursery for a hands-on lesson on how corals are grown and restored, and how nursery work helps Florida Keys reefs recover.",
-            "when": "Cohort C: 10:30 AM\u201312:00 PM \u00b7 Cohort B: 3:00\u20135:00 PM",
+            "description": "Students visit the MOTE coral nursery for a 45-minute lesson on how corals are grown and restored, followed by a 45-minute guided nursery tour showing how nursery work helps Florida Keys reefs recover.",
+            "when": "Cohort C: 10:30 AM\u201312:00 PM",
             "color": 3,
             "location": "MOTE Coral Nursery"
           },
@@ -463,36 +714,63 @@ window.BOOKING_DATA = {
             "tag": "Break",
             "title": "Lunch at REEF",
             "description": "Lunch at REEF's Ocean Exploration Center, arranged by your school.",
-            "when": "Cohort C: 12:00\u201312:30 PM \u00b7 Cohort A: 12:15\u201312:45 PM",
+            "when": "Cohort A: 12:00\u201312:30 PM \u00b7 Cohort C: 12:15\u201312:45 PM \u00b7 Cohort B: 12:30\u20131:00 PM",
             "color": 1,
             "location": "REEF Ocean Exploration Center"
           },
           {
-            "station": "lunch-pk",
+            "station": "bus",
             "tag": "Break",
-            "title": "Lunch at Pennekamp",
-            "description": "Lunch at Pennekamp before the kayak tour, arranged by your school.",
-            "when": "Cohort B: 12:30\u20131:00 PM",
+            "title": "Bus 3 to REEF",
+            "description": "Travel on your group's own school bus between program sites, about 15 minutes, arranged by your school.",
+            "when": "Cohort C: 12:00\u201312:15 PM \u00b7 Cohort A: 12:30\u201312:45 PM \u00b7 Cohort B: 1:00\u20131:15 PM \u00b7 Cohorts B & C: 3:45\u20134:00 PM \u00b7 Cohort A: 5:30\u20135:45 PM \u00b7 Cohorts B & C: 6:00\u20136:15 PM",
+            "color": 3,
+            "location": "School bus"
+          },
+          {
+            "station": "transition",
+            "tag": "Break",
+            "title": "Transition",
+            "description": "Time to wash up, use the restrooms, and get ready for the next block.",
+            "when": "Cohort B: 12:15\u201312:30 PM",
+            "color": 1,
+            "location": "REEF Ocean Exploration Center"
+          },
+          {
+            "station": "snk-check",
+            "tag": "Education",
+            "title": "Snorkel Prep and Field Journal",
+            "description": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
+            "when": "Cohort A: 12:45\u20132:45 PM \u00b7 Cohort A: 2:45\u20133:00 PM \u00b7 Cohort B: 5:30\u20136:00 PM",
             "color": 5,
             "location": "Pennekamp"
           },
           {
-            "station": "ecology",
+            "station": "kyk-check",
             "tag": "Education",
-            "title": "Ecology Hike & Beach Time",
-            "description": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another.",
-            "when": "Cohort A: 12:45\u20133:00 PM",
+            "title": "Kayak Check-In",
+            "description": "Check in for the kayak tour, get fitted for life jackets, and hear the paddling safety briefing.",
+            "when": "Cohort B: 1:15\u20131:30 PM",
             "color": 5,
-            "location": "Pennekamp"
+            "location": "Pennekamp mangrove trails"
           },
           {
             "station": "kayak",
             "tag": "Field Experience",
             "title": "Mangrove Kayak Tour",
             "description": "Students paddle double kayaks through Pennekamp's mangrove channels, learning how mangroves shelter young fish and protect the coast.",
-            "when": "Cohort B: 1:00\u20133:00 PM \u00b7 Cohort C: 3:00\u20135:00 PM",
+            "when": "Cohort B: 1:30\u20133:30 PM",
             "color": 5,
             "location": "Pennekamp mangrove trails"
+          },
+          {
+            "station": "lionfish",
+            "tag": "Hands-On Lab",
+            "title": "Lionfish Lesson & Dissection",
+            "description": "Students investigate invasive lionfish through a guided dissection, looking at anatomy and adaptations and learning why lionfish are a conservation challenge for Florida Keys reefs.",
+            "when": "Cohort C: 2:15\u20133:45 PM \u00b7 Cohort B: 4:00\u20135:30 PM",
+            "color": 1,
+            "location": "REEF Ocean Exploration Center, Science Discovery Classroom"
           },
           {
             "station": "snorkel",
@@ -502,6 +780,24 @@ window.BOOKING_DATA = {
             "when": "Cohort A: 3:00\u20135:30 PM",
             "color": 5,
             "location": "Pennekamp snorkel charter"
+          },
+          {
+            "station": "beach",
+            "tag": "Education",
+            "title": "Rinse Off",
+            "description": "Rinse off at the park showers after the kayak tour.",
+            "when": "Cohort B: 3:30\u20133:45 PM",
+            "color": 5,
+            "location": "Pennekamp beach and showers"
+          },
+          {
+            "station": "ecology",
+            "tag": "Education",
+            "title": "Ecology Hike and Plankton Lab",
+            "description": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another, followed by a plankton lab: students collect plankton samples and examine them under microscopes.",
+            "when": "Cohort C: 4:00\u20136:00 PM",
+            "color": 5,
+            "location": "Pennekamp"
           },
           {
             "station": "dinner",
@@ -546,38 +842,83 @@ window.BOOKING_DATA = {
             "location": "Holiday Inn"
           },
           {
+            "station": "bus",
+            "tag": "Break",
+            "title": "Bus 3 to REEF",
+            "description": "Travel on your group's own school bus between program sites, about 15 minutes, arranged by your school.",
+            "when": "Cohort B: 8:45\u20139:00 AM \u00b7 Cohorts A & C: 9:00\u20139:15 AM \u00b7 Cohort A: 10:45\u201311:00 AM \u00b7 Cohorts B & C: 11:45 AM\u201312:00 PM \u00b7 Cohort C: 12:30\u201312:45 PM \u00b7 Cohort B: 12:45\u20131:00 PM \u00b7 Cohort A: 1:00\u20131:15 PM \u00b7 Cohort B: 2:30\u20132:45 PM",
+            "color": 3,
+            "location": "School bus"
+          },
+          {
+            "station": "snk-check",
+            "tag": "Education",
+            "title": "Snorkel Prep and Field Journal",
+            "description": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
+            "when": "Cohort B: 9:00\u20139:15 AM \u00b7 Cohort C: 12:45\u20132:15 PM \u00b7 Cohort C: 2:15\u20132:30 PM",
+            "color": 5,
+            "location": "Pennekamp"
+          },
+          {
             "station": "mote",
             "tag": "Field Experience",
             "title": "Coral Nursery Lesson at MOTE",
-            "description": "Students visit the MOTE coral nursery for a hands-on lesson on how corals are grown and restored, and how nursery work helps Florida Keys reefs recover.",
-            "when": "Cohort A: 8:30\u201310:30 AM",
+            "description": "Students visit the MOTE coral nursery for a 45-minute lesson on how corals are grown and restored, followed by a 45-minute guided nursery tour showing how nursery work helps Florida Keys reefs recover.",
+            "when": "Cohort A: 9:15\u201310:45 AM \u00b7 Cohort B: 1:00\u20132:30 PM",
             "color": 3,
             "location": "MOTE Coral Nursery"
-          },
-          {
-            "station": "ecology",
-            "tag": "Education",
-            "title": "Ecology Hike & Beach Time",
-            "description": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another.",
-            "when": "Cohort C: 8:30\u201311:00 AM \u00b7 Cohort B: 3:30\u20135:00 PM",
-            "color": 5,
-            "location": "Pennekamp"
           },
           {
             "station": "snorkel",
             "tag": "Field Experience",
             "title": "Coral Reef Boat Snorkel",
             "description": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
-            "when": "Cohort B: 8:45\u201311:30 AM \u00b7 Cohort C: 3:00\u20135:30 PM",
+            "when": "Cohort B: 9:15\u201311:45 AM \u00b7 Cohort C: 2:30\u20135:00 PM",
             "color": 5,
             "location": "Pennekamp snorkel charter"
+          },
+          {
+            "station": "kyk-check",
+            "tag": "Education",
+            "title": "Kayak Check-In",
+            "description": "Check in for the kayak tour, get fitted for life jackets, and hear the paddling safety briefing.",
+            "when": "Cohort C: 9:15\u20139:30 AM \u00b7 Cohort A: 1:15\u20131:30 PM",
+            "color": 5,
+            "location": "Pennekamp mangrove trails"
+          },
+          {
+            "station": "kayak",
+            "tag": "Field Experience",
+            "title": "Mangrove Kayak Tour",
+            "description": "Students paddle double kayaks through Pennekamp's mangrove channels, learning how mangroves shelter young fish and protect the coast.",
+            "when": "Cohort C: 9:30\u201311:30 AM \u00b7 Cohort A: 1:30\u20133:30 PM",
+            "color": 5,
+            "location": "Pennekamp mangrove trails"
           },
           {
             "station": "lionfish",
             "tag": "Hands-On Lab",
             "title": "Lionfish Lesson & Dissection",
             "description": "Students investigate invasive lionfish through a guided dissection, looking at anatomy and adaptations and learning why lionfish are a conservation challenge for Florida Keys reefs.",
-            "when": "Cohorts A & C: 11:00 AM\u201312:00 PM \u00b7 Cohort B: 1:00\u20133:30 PM",
+            "when": "Cohort A: 11:00 AM\u201312:30 PM",
+            "color": 1,
+            "location": "REEF Ocean Exploration Center, Science Discovery Classroom"
+          },
+          {
+            "station": "beach",
+            "tag": "Education",
+            "title": "Rinse Off",
+            "description": "Rinse off at the park showers after the kayak tour.",
+            "when": "Cohort C: 11:30\u201311:45 AM \u00b7 Cohort A: 3:30\u20133:45 PM \u00b7 Cohort B: 4:45\u20135:45 PM \u00b7 Cohort C: 5:00\u20135:45 PM",
+            "color": 5,
+            "location": "Pennekamp beach and showers"
+          },
+          {
+            "station": "transition",
+            "tag": "Break",
+            "title": "Transition",
+            "description": "Time to wash up, use the restrooms, and get ready for the next block.",
+            "when": "Cohort B: 12:00\u201312:15 PM",
             "color": 1,
             "location": "REEF Ocean Exploration Center"
           },
@@ -586,34 +927,25 @@ window.BOOKING_DATA = {
             "tag": "Break",
             "title": "Lunch at REEF",
             "description": "Lunch at REEF's Ocean Exploration Center, arranged by your school.",
-            "when": "Cohorts A, B & C: 12:00\u201312:45 PM",
+            "when": "Cohort C: 12:00\u201312:30 PM \u00b7 Cohort B: 12:15\u201312:45 PM \u00b7 Cohort A: 12:30\u20131:00 PM",
             "color": 1,
             "location": "REEF Ocean Exploration Center"
           },
           {
-            "station": "kayak",
-            "tag": "Field Experience",
-            "title": "Mangrove Kayak Tour",
-            "description": "Students paddle double kayaks through Pennekamp's mangrove channels, learning how mangroves shelter young fish and protect the coast.",
-            "when": "Cohort A: 1:00\u20133:00 PM",
-            "color": 5,
-            "location": "Pennekamp mangrove trails"
-          },
-          {
-            "station": "beach",
+            "station": "ecology",
             "tag": "Education",
-            "title": "Beach Time & Snorkel Check-In",
-            "description": "Time to relax at the beach, rinse off at the park showers, and get ready for the ride back.",
-            "when": "Cohort C: 1:00\u20133:00 PM \u00b7 Cohort A: 3:00\u20135:00 PM",
+            "title": "Ecology Hike and Plankton Lab",
+            "description": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another, followed by a plankton lab: students collect plankton samples and examine them under microscopes.",
+            "when": "Cohort B: 2:45\u20134:45 PM \u00b7 Cohort A: 3:45\u20135:45 PM",
             "color": 5,
-            "location": "Pennekamp beach and showers"
+            "location": "Pennekamp"
           },
           {
             "station": "dinner-pk",
             "tag": "Break",
             "title": "Dinner at Pennekamp",
             "description": "Dinner at Pennekamp before departure, arranged by your school.",
-            "when": "All cohorts: 5:30\u20136:15 PM",
+            "when": "All cohorts: 5:45\u20136:30 PM",
             "color": 5,
             "location": "Pennekamp"
           }

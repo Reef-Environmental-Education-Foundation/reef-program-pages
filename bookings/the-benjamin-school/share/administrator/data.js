@@ -8,12 +8,12 @@ window.BOOKING_DATA = {
   "view": {
     "status": "proposal",
     "statusLabel": "Proposal",
-    "version": "v6",
-    "lastUpdated": "Nov 11, 2026",
+    "version": "v7",
+    "lastUpdated": "Dec 11, 2026",
     "photo": null,
     "orgName": "The Benjamin School",
     "dateLine": "April 15\u201316, 2027",
-    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:30 AM \u2013 6:15 PM",
+    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM",
     "programName": "Florida Keys Ocean Explorers Expedition",
     "summary": "A two-day marine science program for 90 students in Key Largo, organized into three cohorts that rotate through fish identification, a lionfish lesson, kayaking, snorkeling, an ecology hike and a coral nursery visit at REEF's Ocean Exploration Center, the MOTE Coral Nursery and Pennekamp Coral Reef State Park, with a whole-group night activity on Day 1.",
     "scheduleDraft": false,
@@ -40,7 +40,7 @@ window.BOOKING_DATA = {
       },
       {
         "k": "Program Hours",
-        "v": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:30 AM \u2013 6:15 PM"
+        "v": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM"
       },
       {
         "k": "Location",
@@ -48,7 +48,7 @@ window.BOOKING_DATA = {
       },
       {
         "k": "Format",
-        "v": "Three cohorts rotating through seven hands-on experiences",
+        "v": "Three cohorts rotating through eight hands-on experiences",
         "wide": true
       }
     ],
@@ -66,36 +66,68 @@ window.BOOKING_DATA = {
             "name": "Fish ID"
           },
           {
-            "time": "Day 1 12:15-12:45",
+            "time": "Day 1 12:00-12:30",
             "name": "Lunch"
           },
           {
-            "time": "Day 1 12:45-15:00",
-            "name": "Ecology"
+            "time": "Day 1 12:30-12:45",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 1 12:45-14:45",
+            "name": "Snk Check"
+          },
+          {
+            "time": "Day 1 14:45-15:00",
+            "name": "Snk Check"
           },
           {
             "time": "Day 1 15:00-17:30",
             "name": "Snorkel"
           },
           {
-            "time": "Day 2 08:30-10:30",
+            "time": "Day 1 17:30-17:45",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 09:00-09:15",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 09:15-10:45",
             "name": "MOTE"
           },
           {
-            "time": "Day 2 11:00-12:00",
+            "time": "Day 2 10:45-11:00",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 11:00-12:30",
             "name": "Lionfish"
           },
           {
-            "time": "Day 2 12:00-12:45",
+            "time": "Day 2 12:30-13:00",
             "name": "Lunch"
           },
           {
-            "time": "Day 2 13:00-15:00",
+            "time": "Day 2 13:00-13:15",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 13:15-13:30",
+            "name": "Kyk Check"
+          },
+          {
+            "time": "Day 2 13:30-15:30",
             "name": "Kayak"
           },
           {
-            "time": "Day 2 15:00-17:00",
+            "time": "Day 2 15:30-15:45",
             "name": "Beach"
+          },
+          {
+            "time": "Day 2 15:45-17:45",
+            "name": "Ecology"
           }
         ]
       },
@@ -103,36 +135,92 @@ window.BOOKING_DATA = {
         "cohort": "Cohort B",
         "items": [
           {
-            "time": "Day 1 10:30-12:00",
+            "time": "Day 1 10:45-12:15",
             "name": "Fish ID"
+          },
+          {
+            "time": "Day 1 12:15-12:30",
+            "name": "Transition"
           },
           {
             "time": "Day 1 12:30-13:00",
             "name": "Lunch"
           },
           {
-            "time": "Day 1 13:00-15:00",
+            "time": "Day 1 13:00-13:15",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 1 13:15-13:30",
+            "name": "Kyk Check"
+          },
+          {
+            "time": "Day 1 13:30-15:30",
             "name": "Kayak"
           },
           {
-            "time": "Day 1 15:00-17:00",
-            "name": "MOTE"
+            "time": "Day 1 15:30-15:45",
+            "name": "Beach"
           },
           {
-            "time": "Day 2 08:45-11:30",
-            "name": "Snorkel"
+            "time": "Day 1 15:45-16:00",
+            "name": "Bus"
           },
           {
-            "time": "Day 2 12:00-12:45",
-            "name": "Lunch"
-          },
-          {
-            "time": "Day 2 13:00-15:30",
+            "time": "Day 1 16:00-17:30",
             "name": "Lionfish"
           },
           {
-            "time": "Day 2 15:30-17:00",
+            "time": "Day 1 17:30-18:00",
+            "name": "Snk Check"
+          },
+          {
+            "time": "Day 1 18:00-18:15",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 08:45-09:00",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 09:00-09:15",
+            "name": "Snk Check"
+          },
+          {
+            "time": "Day 2 09:15-11:45",
+            "name": "Snorkel"
+          },
+          {
+            "time": "Day 2 11:45-12:00",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 12:00-12:15",
+            "name": "Transition"
+          },
+          {
+            "time": "Day 2 12:15-12:45",
+            "name": "Lunch"
+          },
+          {
+            "time": "Day 2 12:45-13:00",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 13:00-14:30",
+            "name": "MOTE"
+          },
+          {
+            "time": "Day 2 14:30-14:45",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 14:45-16:45",
             "name": "Ecology"
+          },
+          {
+            "time": "Day 2 16:45-17:45",
+            "name": "Beach"
           }
         ]
       },
@@ -144,36 +232,76 @@ window.BOOKING_DATA = {
             "name": "MOTE"
           },
           {
-            "time": "Day 1 12:00-12:30",
+            "time": "Day 1 12:00-12:15",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 1 12:15-12:45",
             "name": "Lunch"
           },
           {
-            "time": "Day 1 12:30-14:30",
+            "time": "Day 1 12:45-14:15",
             "name": "Fish ID"
           },
           {
-            "time": "Day 1 15:00-17:00",
-            "name": "Kayak"
-          },
-          {
-            "time": "Day 2 08:30-11:00",
-            "name": "Ecology"
-          },
-          {
-            "time": "Day 2 11:00-12:00",
+            "time": "Day 1 14:15-15:45",
             "name": "Lionfish"
           },
           {
-            "time": "Day 2 12:00-12:45",
-            "name": "Lunch"
+            "time": "Day 1 15:45-16:00",
+            "name": "Bus"
           },
           {
-            "time": "Day 2 13:00-15:00",
+            "time": "Day 1 16:00-18:00",
+            "name": "Ecology"
+          },
+          {
+            "time": "Day 1 18:00-18:15",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 09:00-09:15",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 09:15-09:30",
+            "name": "Kyk Check"
+          },
+          {
+            "time": "Day 2 09:30-11:30",
+            "name": "Kayak"
+          },
+          {
+            "time": "Day 2 11:30-11:45",
             "name": "Beach"
           },
           {
-            "time": "Day 2 15:00-17:30",
+            "time": "Day 2 11:45-12:00",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 12:00-12:30",
+            "name": "Lunch"
+          },
+          {
+            "time": "Day 2 12:30-12:45",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 12:45-14:15",
+            "name": "Snk Check"
+          },
+          {
+            "time": "Day 2 14:15-14:30",
+            "name": "Snk Check"
+          },
+          {
+            "time": "Day 2 14:30-17:00",
             "name": "Snorkel"
+          },
+          {
+            "time": "Day 2 17:00-17:45",
+            "name": "Beach"
           }
         ]
       }
@@ -184,11 +312,11 @@ window.BOOKING_DATA = {
         "label": "Program begins. Students work in 3 small groups (cohorts) that rotate between activities."
       },
       {
-        "time": "12:00 PM\u20131:00 PM",
+        "time": "8:45 AM\u20136:15 PM",
         "label": "Picnic lunch. Each cohort has its own lunch time in this window."
       },
       {
-        "time": "6:15 PM",
+        "time": "6:30 PM",
         "label": "Program ends."
       }
     ],
@@ -241,8 +369,8 @@ window.BOOKING_DATA = {
     ],
     "optional": [],
     "paymentTerms": [
-      "A $5,718.72 deposit holds your group's date and is due Nov 25, 2026.",
-      "Payment 2 of $8,578.08 is due Nov 25, 2026.",
+      "A $5,718.72 deposit holds your group's date and is due Dec 25, 2026.",
+      "Payment 2 of $8,578.08 is due Dec 25, 2026.",
       "The final payment is due Jan 15, 2027. Its amount is the balance under the agreement.",
       "The agreement guarantees $24,463.41 of program cost for a minimum of 77 paid spaces.",
       "Payment dates are provisional until the agreement date is set.",
