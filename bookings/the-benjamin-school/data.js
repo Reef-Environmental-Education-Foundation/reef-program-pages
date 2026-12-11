@@ -11,7 +11,7 @@ window.BOOKING_DATA = {
   "proposal": {
     "meta": {
       "bookingId": "recXmG8ySdXrgmj85",
-      "proposalVersion": "v7",
+      "proposalVersion": "v8",
       "proposalDate": "",
       "programTypeLabel": "Expedition",
       "programWord": "Expedition"
@@ -22,7 +22,7 @@ window.BOOKING_DATA = {
     "scheduleDraft": false,
     "rotation": {
       "heading": "Three Cohorts, One Coordinated Schedule",
-      "intro": "Students will be divided into three cohorts. Cohorts rotate among Citizen Science & Fish Identification, Coral Nursery Lesson at MOTE, a scheduled lunch, a scheduled break, a scheduled break, Snorkel Prep and Field Journal, Kayak Check-In, Mangrove Kayak Tour, Lionfish Lesson & Dissection, Coral Reef Boat Snorkel, Rinse Off, Ecology Hike and Plankton Lab, a scheduled break, Night Activity: Human Impact Skits, a scheduled break, and a scheduled break. Activities run concurrently, so the schedule below shows where each cohort will be throughout the day.",
+      "intro": "Students will be divided into three cohorts. Cohorts rotate among Citizen Science & Fish Identification, Coral Nursery Lesson at MOTE, a scheduled lunch, a scheduled break, a scheduled break, Snorkel Prep and Field Journal, Kayak Check-In, Mangrove Kayak Tour, Lionfish Lesson & Dissection, Snorkel Check-In, Coral Reef Boat Snorkel, Rinse Off, Ecology Hike and Plankton Lab, a scheduled break, Night Activity: Human Impact Skits, a scheduled break, Rinse Off and Field Journal, and a scheduled break. Activities run concurrently, so the schedule below shows where each cohort will be throughout the day.",
       "startTime": "07:00",
       "endTime": "21:00",
       "slotMinutes": 15,
@@ -74,7 +74,7 @@ window.BOOKING_DATA = {
         },
         {
           "id": "bus",
-          "name": "Bus 3 to REEF",
+          "name": "Bus Transfer",
           "short": "Bus",
           "location": "School bus",
           "type": "meal",
@@ -91,9 +91,9 @@ window.BOOKING_DATA = {
           "countsAsActivity": false
         },
         {
-          "id": "snk-check",
+          "id": "snk-prep",
           "name": "Snorkel Prep and Field Journal",
-          "short": "Snk Check",
+          "short": "Snk Prep",
           "location": "Pennekamp",
           "type": "experience",
           "color": 5,
@@ -121,10 +121,19 @@ window.BOOKING_DATA = {
           "id": "lionfish",
           "name": "Lionfish Lesson & Dissection",
           "short": "Lionfish",
-          "location": "REEF Ocean Exploration Center, Science Discovery Classroom",
+          "location": "REEF Ocean Exploration Center",
           "type": "experience",
           "color": 1,
           "countsAsActivity": true
+        },
+        {
+          "id": "snk-check",
+          "name": "Snorkel Check-In",
+          "short": "Snk Check",
+          "location": "Pennekamp snorkel charter",
+          "type": "experience",
+          "color": 5,
+          "countsAsActivity": false
         },
         {
           "id": "snorkel",
@@ -178,6 +187,15 @@ window.BOOKING_DATA = {
           "location": "Holiday Inn",
           "type": "meal",
           "color": 4,
+          "countsAsActivity": false
+        },
+        {
+          "id": "rinse-fj",
+          "name": "Rinse Off and Field Journal",
+          "short": "Rinse FJ",
+          "location": "Pennekamp beach and showers",
+          "type": "experience",
+          "color": 5,
           "countsAsActivity": false
         },
         {
@@ -256,7 +274,7 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "A",
-          "station": "snk-check",
+          "station": "snk-prep",
           "start": "12:45",
           "end": "14:45",
           "day": 1
@@ -354,7 +372,7 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "B",
-          "station": "snk-check",
+          "station": "snk-prep",
           "start": "17:30",
           "end": "18:00",
           "day": 1
@@ -508,7 +526,7 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "C",
-          "station": "snk-check",
+          "station": "snk-prep",
           "start": "12:45",
           "end": "14:15",
           "day": 2
@@ -585,14 +603,14 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "B",
-          "station": "beach",
+          "station": "rinse-fj",
           "start": "16:45",
           "end": "17:45",
           "day": 2
         },
         {
           "cohort": "C",
-          "station": "beach",
+          "station": "rinse-fj",
           "start": "17:00",
           "end": "17:45",
           "day": 2
@@ -864,7 +882,7 @@ window.BOOKING_DATA = {
           {
             "station": "bus",
             "tag": "Break",
-            "title": "Bus 3 to REEF",
+            "title": "Bus Transfer",
             "description": "Travel on your group's own school bus between program sites, about 15 minutes, arranged by your school.",
             "when": "Cohort C: 12:00\u201312:15 PM \u00b7 Cohort A: 12:30\u201312:45 PM \u00b7 Cohort B: 1:00\u20131:15 PM \u00b7 Cohorts B & C: 3:45\u20134:00 PM \u00b7 Cohort A: 5:30\u20135:45 PM \u00b7 Cohorts B & C: 6:00\u20136:15 PM",
             "color": 3,
@@ -880,11 +898,11 @@ window.BOOKING_DATA = {
             "location": "REEF Ocean Exploration Center"
           },
           {
-            "station": "snk-check",
+            "station": "snk-prep",
             "tag": "Education",
             "title": "Snorkel Prep and Field Journal",
             "description": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
-            "when": "Cohort A: 12:45\u20132:45 PM \u00b7 Cohort A: 2:45\u20133:00 PM \u00b7 Cohort B: 5:30\u20136:00 PM",
+            "when": "Cohort A: 12:45\u20132:45 PM \u00b7 Cohort B: 5:30\u20136:00 PM",
             "color": 5,
             "location": "Pennekamp"
           },
@@ -913,7 +931,16 @@ window.BOOKING_DATA = {
             "description": "Students investigate invasive lionfish through a guided dissection, looking at anatomy and adaptations and learning why lionfish are a conservation challenge for Florida Keys reefs.",
             "when": "Cohort C: 2:15\u20133:45 PM \u00b7 Cohort B: 4:00\u20135:30 PM",
             "color": 1,
-            "location": "REEF Ocean Exploration Center, Science Discovery Classroom"
+            "location": "REEF Ocean Exploration Center"
+          },
+          {
+            "station": "snk-check",
+            "tag": "Education",
+            "title": "Snorkel Check-In",
+            "description": "Check in with the snorkel charter, get fitted for snorkel gear, and hear the safety briefing before boarding.",
+            "when": "Cohort A: 2:45\u20133:00 PM",
+            "color": 5,
+            "location": "Pennekamp snorkel charter"
           },
           {
             "station": "snorkel",
@@ -987,7 +1014,7 @@ window.BOOKING_DATA = {
           {
             "station": "bus",
             "tag": "Break",
-            "title": "Bus 3 to REEF",
+            "title": "Bus Transfer",
             "description": "Travel on your group's own school bus between program sites, about 15 minutes, arranged by your school.",
             "when": "Cohort B: 8:45\u20139:00 AM \u00b7 Cohorts A & C: 9:00\u20139:15 AM \u00b7 Cohort A: 10:45\u201311:00 AM \u00b7 Cohorts B & C: 11:45 AM\u201312:00 PM \u00b7 Cohort C: 12:30\u201312:45 PM \u00b7 Cohort B: 12:45\u20131:00 PM \u00b7 Cohort A: 1:00\u20131:15 PM \u00b7 Cohort B: 2:30\u20132:45 PM",
             "color": 3,
@@ -996,11 +1023,11 @@ window.BOOKING_DATA = {
           {
             "station": "snk-check",
             "tag": "Education",
-            "title": "Snorkel Prep and Field Journal",
-            "description": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
-            "when": "Cohort B: 9:00\u20139:15 AM \u00b7 Cohort C: 12:45\u20132:15 PM \u00b7 Cohort C: 2:15\u20132:30 PM",
+            "title": "Snorkel Check-In",
+            "description": "Check in with the snorkel charter, get fitted for snorkel gear, and hear the safety briefing before boarding.",
+            "when": "Cohort B: 9:00\u20139:15 AM \u00b7 Cohort C: 2:15\u20132:30 PM",
             "color": 5,
-            "location": "Pennekamp"
+            "location": "Pennekamp snorkel charter"
           },
           {
             "station": "mote",
@@ -1045,14 +1072,14 @@ window.BOOKING_DATA = {
             "description": "Students investigate invasive lionfish through a guided dissection, looking at anatomy and adaptations and learning why lionfish are a conservation challenge for Florida Keys reefs.",
             "when": "Cohort A: 11:00 AM\u201312:30 PM",
             "color": 1,
-            "location": "REEF Ocean Exploration Center, Science Discovery Classroom"
+            "location": "REEF Ocean Exploration Center"
           },
           {
             "station": "beach",
             "tag": "Education",
             "title": "Rinse Off",
             "description": "Rinse off at the park showers after the kayak tour.",
-            "when": "Cohort C: 11:30\u201311:45 AM \u00b7 Cohort A: 3:30\u20133:45 PM \u00b7 Cohort B: 4:45\u20135:45 PM \u00b7 Cohort C: 5:00\u20135:45 PM",
+            "when": "Cohort C: 11:30\u201311:45 AM \u00b7 Cohort A: 3:30\u20133:45 PM",
             "color": 5,
             "location": "Pennekamp beach and showers"
           },
@@ -1075,6 +1102,15 @@ window.BOOKING_DATA = {
             "location": "REEF Ocean Exploration Center"
           },
           {
+            "station": "snk-prep",
+            "tag": "Education",
+            "title": "Snorkel Prep and Field Journal",
+            "description": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
+            "when": "Cohort C: 12:45\u20132:15 PM",
+            "color": 5,
+            "location": "Pennekamp"
+          },
+          {
             "station": "ecology",
             "tag": "Education",
             "title": "Ecology Hike and Plankton Lab",
@@ -1082,6 +1118,15 @@ window.BOOKING_DATA = {
             "when": "Cohort B: 2:45\u20134:45 PM \u00b7 Cohort A: 3:45\u20135:45 PM",
             "color": 5,
             "location": "Pennekamp"
+          },
+          {
+            "station": "rinse-fj",
+            "tag": "Education",
+            "title": "Rinse Off and Field Journal",
+            "description": "Rinse off at the park showers, then write up the day's observations in your field journal before dinner.",
+            "when": "Cohort B: 4:45\u20135:45 PM \u00b7 Cohort C: 5:00\u20135:45 PM",
+            "color": 5,
+            "location": "Pennekamp beach and showers"
           },
           {
             "station": "dinner-pk",
@@ -1171,7 +1216,7 @@ window.BOOKING_DATA = {
     "share": {
       "status": "proposal",
       "statusLabel": "Proposal",
-      "version": "v7",
+      "version": "v8",
       "lastUpdated": "Dec 11, 2026",
       "needs": [
         {

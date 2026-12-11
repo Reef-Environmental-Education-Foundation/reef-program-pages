@@ -8,7 +8,7 @@ window.BOOKING_DATA = {
   "view": {
     "status": "proposal",
     "statusLabel": "Proposal",
-    "version": "v7",
+    "version": "v8",
     "lastUpdated": "Dec 11, 2026",
     "photo": null,
     "orgName": "The Benjamin School",
@@ -52,6 +52,11 @@ window.BOOKING_DATA = {
         "color": 1
       },
       {
+        "title": "Snorkel Check-In",
+        "text": "Check in with the snorkel charter, get fitted for snorkel gear, and hear the safety briefing before boarding.",
+        "color": 5
+      },
+      {
         "title": "Coral Reef Boat Snorkel",
         "text": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
         "color": 5
@@ -72,8 +77,8 @@ window.BOOKING_DATA = {
         "color": 4
       },
       {
-        "title": "Snorkel Prep and Field Journal",
-        "text": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
+        "title": "Snorkel Check-In",
+        "text": "Check in with the snorkel charter, get fitted for snorkel gear, and hear the safety briefing before boarding.",
         "color": 5
       },
       {
@@ -107,8 +112,18 @@ window.BOOKING_DATA = {
         "color": 5
       },
       {
+        "title": "Snorkel Prep and Field Journal",
+        "text": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
+        "color": 5
+      },
+      {
         "title": "Ecology Hike and Plankton Lab",
         "text": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another, followed by a plankton lab: students collect plankton samples and examine them under microscopes.",
+        "color": 5
+      },
+      {
+        "title": "Rinse Off and Field Journal",
+        "text": "Rinse off at the park showers, then write up the day's observations in your field journal before dinner.",
         "color": 5
       }
     ],

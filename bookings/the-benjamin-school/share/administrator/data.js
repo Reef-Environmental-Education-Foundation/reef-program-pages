@@ -8,7 +8,7 @@ window.BOOKING_DATA = {
   "view": {
     "status": "proposal",
     "statusLabel": "Proposal",
-    "version": "v7",
+    "version": "v8",
     "lastUpdated": "Dec 11, 2026",
     "photo": null,
     "orgName": "The Benjamin School",
@@ -75,7 +75,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 1 12:45-14:45",
-            "name": "Snk Check"
+            "name": "Snk Prep"
           },
           {
             "time": "Day 1 14:45-15:00",
@@ -172,7 +172,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 1 17:30-18:00",
-            "name": "Snk Check"
+            "name": "Snk Prep"
           },
           {
             "time": "Day 1 18:00-18:15",
@@ -220,7 +220,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 16:45-17:45",
-            "name": "Beach"
+            "name": "Rinse FJ"
           }
         ]
       },
@@ -289,7 +289,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 12:45-14:15",
-            "name": "Snk Check"
+            "name": "Snk Prep"
           },
           {
             "time": "Day 2 14:15-14:30",
@@ -301,7 +301,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 17:00-17:45",
-            "name": "Beach"
+            "name": "Rinse FJ"
           }
         ]
       }
