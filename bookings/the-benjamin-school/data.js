@@ -93,7 +93,7 @@ window.BOOKING_DATA = {
         {
           "id": "snk-prep",
           "name": "Snorkel Prep and Field Journal",
-          "short": "Snk Prep",
+          "short": "Prep",
           "location": "Pennekamp",
           "type": "experience",
           "color": 5,
@@ -102,7 +102,7 @@ window.BOOKING_DATA = {
         {
           "id": "kyk-check",
           "name": "Kayak Check-In",
-          "short": "Kyk Check",
+          "short": "Check-In",
           "location": "Pennekamp mangrove trails",
           "type": "experience",
           "color": 5,
@@ -129,7 +129,7 @@ window.BOOKING_DATA = {
         {
           "id": "snk-check",
           "name": "Snorkel Check-In",
-          "short": "Snk Check",
+          "short": "Check-In",
           "location": "Pennekamp snorkel charter",
           "type": "experience",
           "color": 5,
@@ -147,7 +147,7 @@ window.BOOKING_DATA = {
         {
           "id": "beach",
           "name": "Rinse Off",
-          "short": "Beach",
+          "short": "Rinse Off",
           "location": "Pennekamp beach and showers",
           "type": "experience",
           "color": 5,
@@ -192,7 +192,7 @@ window.BOOKING_DATA = {
         {
           "id": "rinse-fj",
           "name": "Rinse Off and Field Journal",
-          "short": "Rinse FJ",
+          "short": "Journal",
           "location": "Pennekamp beach and showers",
           "type": "experience",
           "color": 5,

@@ -75,11 +75,11 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 1 12:45-14:45",
-            "name": "Snk Prep"
+            "name": "Prep"
           },
           {
             "time": "Day 1 14:45-15:00",
-            "name": "Snk Check"
+            "name": "Check-In"
           },
           {
             "time": "Day 1 15:00-17:30",
@@ -115,7 +115,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 13:15-13:30",
-            "name": "Kyk Check"
+            "name": "Check-In"
           },
           {
             "time": "Day 2 13:30-15:30",
@@ -123,7 +123,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 15:30-15:45",
-            "name": "Beach"
+            "name": "Rinse Off"
           },
           {
             "time": "Day 2 15:45-17:45",
@@ -152,7 +152,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 1 13:15-13:30",
-            "name": "Kyk Check"
+            "name": "Check-In"
           },
           {
             "time": "Day 1 13:30-15:30",
@@ -160,7 +160,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 1 15:30-15:45",
-            "name": "Beach"
+            "name": "Rinse Off"
           },
           {
             "time": "Day 1 15:45-16:00",
@@ -172,7 +172,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 1 17:30-18:00",
-            "name": "Snk Prep"
+            "name": "Prep"
           },
           {
             "time": "Day 1 18:00-18:15",
@@ -184,7 +184,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 09:00-09:15",
-            "name": "Snk Check"
+            "name": "Check-In"
           },
           {
             "time": "Day 2 09:15-11:45",
@@ -220,7 +220,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 16:45-17:45",
-            "name": "Rinse FJ"
+            "name": "Journal"
           }
         ]
       },
@@ -265,7 +265,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 09:15-09:30",
-            "name": "Kyk Check"
+            "name": "Check-In"
           },
           {
             "time": "Day 2 09:30-11:30",
@@ -273,7 +273,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 11:30-11:45",
-            "name": "Beach"
+            "name": "Rinse Off"
           },
           {
             "time": "Day 2 11:45-12:00",
@@ -289,11 +289,11 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 12:45-14:15",
-            "name": "Snk Prep"
+            "name": "Prep"
           },
           {
             "time": "Day 2 14:15-14:30",
-            "name": "Snk Check"
+            "name": "Check-In"
           },
           {
             "time": "Day 2 14:30-17:00",
@@ -301,7 +301,7 @@ window.BOOKING_DATA = {
           },
           {
             "time": "Day 2 17:00-17:45",
-            "name": "Rinse FJ"
+            "name": "Journal"
           }
         ]
       }
