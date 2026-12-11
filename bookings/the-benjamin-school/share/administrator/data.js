@@ -8,12 +8,12 @@ window.BOOKING_DATA = {
   "view": {
     "status": "proposal",
     "statusLabel": "Proposal",
-    "version": "v8",
+    "version": "v9",
     "lastUpdated": "Dec 11, 2026",
     "photo": null,
     "orgName": "The Benjamin School",
     "dateLine": "April 15\u201316, 2027",
-    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM",
+    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:15 AM \u2013 6:30 PM",
     "programName": "Florida Keys Ocean Explorers Expedition",
     "summary": "A two-day marine science program for 90 students in Key Largo, organized into three cohorts that rotate through fish identification, a lionfish lesson, kayaking, snorkeling, an ecology hike and a coral nursery visit at REEF's Ocean Exploration Center, the MOTE Coral Nursery and Pennekamp Coral Reef State Park, with a whole-group night activity on Day 1.",
     "scheduleDraft": false,
@@ -40,7 +40,7 @@ window.BOOKING_DATA = {
       },
       {
         "k": "Program Hours",
-        "v": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM"
+        "v": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:15 AM \u2013 6:30 PM"
       },
       {
         "k": "Location",
@@ -70,12 +70,12 @@ window.BOOKING_DATA = {
             "name": "Lunch"
           },
           {
-            "time": "Day 1 12:30-12:45",
-            "name": "Bus"
+            "time": "Day 1 12:30-14:30",
+            "name": "Prep"
           },
           {
-            "time": "Day 1 12:45-14:45",
-            "name": "Prep"
+            "time": "Day 1 14:30-14:45",
+            "name": "Bus"
           },
           {
             "time": "Day 1 14:45-15:00",
@@ -179,47 +179,47 @@ window.BOOKING_DATA = {
             "name": "Bus"
           },
           {
-            "time": "Day 2 08:45-09:00",
+            "time": "Day 2 08:00-08:15",
             "name": "Bus"
           },
           {
-            "time": "Day 2 09:00-09:15",
+            "time": "Day 2 08:15-08:30",
             "name": "Check-In"
           },
           {
-            "time": "Day 2 09:15-11:45",
+            "time": "Day 2 08:30-11:30",
             "name": "Snorkel"
           },
           {
-            "time": "Day 2 11:45-12:00",
+            "time": "Day 2 11:30-11:45",
             "name": "Bus"
           },
           {
-            "time": "Day 2 12:00-12:15",
+            "time": "Day 2 11:45-12:00",
             "name": "Transition"
           },
           {
-            "time": "Day 2 12:15-12:45",
+            "time": "Day 2 12:00-12:30",
             "name": "Lunch"
           },
           {
-            "time": "Day 2 12:45-13:00",
+            "time": "Day 2 12:30-12:45",
             "name": "Bus"
           },
           {
-            "time": "Day 2 13:00-14:30",
+            "time": "Day 2 12:45-14:15",
             "name": "MOTE"
           },
           {
-            "time": "Day 2 14:30-14:45",
+            "time": "Day 2 14:15-14:30",
             "name": "Bus"
           },
           {
-            "time": "Day 2 14:45-16:45",
+            "time": "Day 2 14:30-16:30",
             "name": "Ecology"
           },
           {
-            "time": "Day 2 16:45-17:45",
+            "time": "Day 2 16:30-17:45",
             "name": "Journal"
           }
         ]
@@ -280,16 +280,20 @@ window.BOOKING_DATA = {
             "name": "Bus"
           },
           {
-            "time": "Day 2 12:00-12:30",
+            "time": "Day 2 12:00-12:15",
+            "name": "Transition"
+          },
+          {
+            "time": "Day 2 12:15-12:45",
             "name": "Lunch"
           },
           {
-            "time": "Day 2 12:30-12:45",
-            "name": "Bus"
+            "time": "Day 2 12:45-14:00",
+            "name": "Prep"
           },
           {
-            "time": "Day 2 12:45-14:15",
-            "name": "Prep"
+            "time": "Day 2 14:00-14:15",
+            "name": "Bus"
           },
           {
             "time": "Day 2 14:15-14:30",
@@ -300,7 +304,11 @@ window.BOOKING_DATA = {
             "name": "Snorkel"
           },
           {
-            "time": "Day 2 17:00-17:45",
+            "time": "Day 2 17:00-17:15",
+            "name": "Bus"
+          },
+          {
+            "time": "Day 2 17:15-17:45",
             "name": "Journal"
           }
         ]
@@ -312,7 +320,7 @@ window.BOOKING_DATA = {
         "label": "Program begins. Students work in 3 small groups (cohorts) that rotate between activities."
       },
       {
-        "time": "8:45 AM\u20136:15 PM",
+        "time": "8:00 AM\u20136:15 PM",
         "label": "Picnic lunch. Each cohort has its own lunch time in this window."
       },
       {
@@ -348,8 +356,8 @@ window.BOOKING_DATA = {
       }
     ],
     "pricing": {
-      "total": "$28,593.60",
-      "perStudent": "$317.71",
+      "total": "$30,425.85",
+      "perStudent": "$338.07",
       "chaperones": "All 10 chaperones are complimentary.",
       "note": "Estimated total. REEF sends a revised proposal if anything that affects price changes."
     },
@@ -358,7 +366,7 @@ window.BOOKING_DATA = {
       "Fish identification and citizen science through REEF's Volunteer Fish Survey Project",
       "An invasive species lesson with a lionfish dissection, and a coral reef and marine ecology lesson",
       "A coral nursery lesson at MOTE",
-      "A coral reef boat snorkel with fish surveys on a Pennekamp snorkel charter, with snorkeling gear provided",
+      "A Coral Reef Snorkel with Fish ID with Silent World Dive Center in Key Largo, with snorkeling gear provided",
       "A mangrove kayak tour at Pennekamp",
       "Park entrance fees for your group",
       "Instructional materials and REEF survey supplies for every student"
@@ -369,10 +377,10 @@ window.BOOKING_DATA = {
     ],
     "optional": [],
     "paymentTerms": [
-      "A $5,718.72 deposit holds your group's date and is due Dec 25, 2026.",
-      "Payment 2 of $8,578.08 is due Dec 25, 2026.",
+      "A $6,085.17 deposit holds your group's date and is due Dec 25, 2026.",
+      "Payment 2 of $9,127.75 is due Dec 25, 2026.",
       "The final payment is due Jan 15, 2027. Its amount is the balance under the agreement.",
-      "The agreement guarantees $24,463.41 of program cost for a minimum of 77 paid spaces.",
+      "The agreement guarantees $26,031.01 of program cost for a minimum of 77 paid spaces.",
       "Payment dates are provisional until the agreement date is set.",
       "A 10% late fee applies to payments more than 14 days past due."
     ],

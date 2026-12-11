@@ -11,7 +11,7 @@ window.BOOKING_DATA = {
   "proposal": {
     "meta": {
       "bookingId": "recXmG8ySdXrgmj85",
-      "proposalVersion": "v8",
+      "proposalVersion": "v9",
       "proposalDate": "",
       "programTypeLabel": "Expedition",
       "programWord": "Expedition"
@@ -22,7 +22,7 @@ window.BOOKING_DATA = {
     "scheduleDraft": false,
     "rotation": {
       "heading": "Three Cohorts, One Coordinated Schedule",
-      "intro": "Students will be divided into three cohorts. Cohorts rotate among Citizen Science & Fish Identification, Coral Nursery Lesson at MOTE, a scheduled lunch, a scheduled break, a scheduled break, Snorkel Prep and Field Journal, Kayak Check-In, Mangrove Kayak Tour, Lionfish Lesson & Dissection, Snorkel Check-In, Coral Reef Boat Snorkel, Rinse Off, Ecology Hike and Plankton Lab, a scheduled break, Night Activity: Human Impact Skits, a scheduled break, Rinse Off and Field Journal, and a scheduled break. Activities run concurrently, so the schedule below shows where each cohort will be throughout the day.",
+      "intro": "Students will be divided into three cohorts. Cohorts rotate among Citizen Science & Fish Identification, Coral Nursery Lesson at MOTE, a scheduled lunch, a scheduled break, a scheduled break, Snorkel Prep and Field Journal, Kayak Check-In, Mangrove Kayak Tour, Lionfish Lesson & Dissection, Snorkel Check-In, Coral Reef Snorkel with Fish ID, Rinse Off, Ecology Hike and Plankton Lab, a scheduled break, Night Activity: Human Impact Skits, a scheduled break, Rinse Off and Field Journal, and a scheduled break. Activities run concurrently, so the schedule below shows where each cohort will be throughout the day.",
       "startTime": "07:00",
       "endTime": "21:00",
       "slotMinutes": 15,
@@ -94,9 +94,9 @@ window.BOOKING_DATA = {
           "id": "snk-prep",
           "name": "Snorkel Prep and Field Journal",
           "short": "Prep",
-          "location": "Pennekamp",
+          "location": "REEF Ocean Exploration Center",
           "type": "experience",
-          "color": 5,
+          "color": 1,
           "countsAsActivity": true
         },
         {
@@ -130,18 +130,18 @@ window.BOOKING_DATA = {
           "id": "snk-check",
           "name": "Snorkel Check-In",
           "short": "Check-In",
-          "location": "Pennekamp snorkel charter",
+          "location": "Silent World Dive Center, 51 Garden Cove Drive, Key Largo, FL 33037",
           "type": "experience",
-          "color": 5,
+          "color": 3,
           "countsAsActivity": false
         },
         {
           "id": "snorkel",
-          "name": "Coral Reef Boat Snorkel",
+          "name": "Coral Reef Snorkel with Fish ID",
           "short": "Snorkel",
-          "location": "Pennekamp snorkel charter",
+          "location": "Silent World Dive Center, 51 Garden Cove Drive, Key Largo, FL 33037",
           "type": "experience",
-          "color": 5,
+          "color": 4,
           "countsAsActivity": true
         },
         {
@@ -260,9 +260,9 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "A",
-          "station": "bus",
+          "station": "snk-prep",
           "start": "12:30",
-          "end": "12:45",
+          "end": "14:30",
           "day": 1
         },
         {
@@ -270,13 +270,6 @@ window.BOOKING_DATA = {
           "station": "lunch",
           "start": "12:30",
           "end": "13:00",
-          "day": 1
-        },
-        {
-          "cohort": "A",
-          "station": "snk-prep",
-          "start": "12:45",
-          "end": "14:45",
           "day": 1
         },
         {
@@ -312,6 +305,13 @@ window.BOOKING_DATA = {
           "station": "lionfish",
           "start": "14:15",
           "end": "15:45",
+          "day": 1
+        },
+        {
+          "cohort": "A",
+          "station": "bus",
+          "start": "14:30",
+          "end": "14:45",
           "day": 1
         },
         {
@@ -394,20 +394,27 @@ window.BOOKING_DATA = {
         {
           "cohort": "B",
           "station": "bus",
-          "start": "08:45",
-          "end": "09:00",
-          "day": 2
-        },
-        {
-          "cohort": "A",
-          "station": "bus",
-          "start": "09:00",
-          "end": "09:15",
+          "start": "08:00",
+          "end": "08:15",
           "day": 2
         },
         {
           "cohort": "B",
           "station": "snk-check",
+          "start": "08:15",
+          "end": "08:30",
+          "day": 2
+        },
+        {
+          "cohort": "B",
+          "station": "snorkel",
+          "start": "08:30",
+          "end": "11:30",
+          "day": 2
+        },
+        {
+          "cohort": "A",
+          "station": "bus",
           "start": "09:00",
           "end": "09:15",
           "day": 2
@@ -424,13 +431,6 @@ window.BOOKING_DATA = {
           "station": "mote",
           "start": "09:15",
           "end": "10:45",
-          "day": 2
-        },
-        {
-          "cohort": "B",
-          "station": "snorkel",
-          "start": "09:15",
-          "end": "11:45",
           "day": 2
         },
         {
@@ -462,6 +462,13 @@ window.BOOKING_DATA = {
           "day": 2
         },
         {
+          "cohort": "B",
+          "station": "bus",
+          "start": "11:30",
+          "end": "11:45",
+          "day": 2
+        },
+        {
           "cohort": "C",
           "station": "beach",
           "start": "11:30",
@@ -470,7 +477,7 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "B",
-          "station": "bus",
+          "station": "transition",
           "start": "11:45",
           "end": "12:00",
           "day": 2
@@ -484,6 +491,13 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "B",
+          "station": "lunch",
+          "start": "12:00",
+          "end": "12:30",
+          "day": 2
+        },
+        {
+          "cohort": "C",
           "station": "transition",
           "start": "12:00",
           "end": "12:15",
@@ -491,13 +505,6 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "C",
-          "station": "lunch",
-          "start": "12:00",
-          "end": "12:30",
-          "day": 2
-        },
-        {
-          "cohort": "B",
           "station": "lunch",
           "start": "12:15",
           "end": "12:45",
@@ -511,7 +518,7 @@ window.BOOKING_DATA = {
           "day": 2
         },
         {
-          "cohort": "C",
+          "cohort": "B",
           "station": "bus",
           "start": "12:30",
           "end": "12:45",
@@ -519,16 +526,16 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "B",
-          "station": "bus",
+          "station": "mote",
           "start": "12:45",
-          "end": "13:00",
+          "end": "14:15",
           "day": 2
         },
         {
           "cohort": "C",
           "station": "snk-prep",
           "start": "12:45",
-          "end": "14:15",
+          "end": "14:00",
           "day": 2
         },
         {
@@ -536,13 +543,6 @@ window.BOOKING_DATA = {
           "station": "bus",
           "start": "13:00",
           "end": "13:15",
-          "day": 2
-        },
-        {
-          "cohort": "B",
-          "station": "mote",
-          "start": "13:00",
-          "end": "14:30",
           "day": 2
         },
         {
@@ -561,6 +561,20 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "C",
+          "station": "bus",
+          "start": "14:00",
+          "end": "14:15",
+          "day": 2
+        },
+        {
+          "cohort": "B",
+          "station": "bus",
+          "start": "14:15",
+          "end": "14:30",
+          "day": 2
+        },
+        {
+          "cohort": "C",
           "station": "snk-check",
           "start": "14:15",
           "end": "14:30",
@@ -568,9 +582,9 @@ window.BOOKING_DATA = {
         },
         {
           "cohort": "B",
-          "station": "bus",
+          "station": "ecology",
           "start": "14:30",
-          "end": "14:45",
+          "end": "16:30",
           "day": 2
         },
         {
@@ -578,13 +592,6 @@ window.BOOKING_DATA = {
           "station": "snorkel",
           "start": "14:30",
           "end": "17:00",
-          "day": 2
-        },
-        {
-          "cohort": "B",
-          "station": "ecology",
-          "start": "14:45",
-          "end": "16:45",
           "day": 2
         },
         {
@@ -604,14 +611,21 @@ window.BOOKING_DATA = {
         {
           "cohort": "B",
           "station": "rinse-fj",
-          "start": "16:45",
+          "start": "16:30",
           "end": "17:45",
           "day": 2
         },
         {
           "cohort": "C",
-          "station": "rinse-fj",
+          "station": "bus",
           "start": "17:00",
+          "end": "17:15",
+          "day": 2
+        },
+        {
+          "cohort": "C",
+          "station": "rinse-fj",
+          "start": "17:15",
           "end": "17:45",
           "day": 2
         }
@@ -709,7 +723,7 @@ window.BOOKING_DATA = {
       "range": "April 15\u201316, 2027"
     },
     "location": "Key Largo, Florida",
-    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM",
+    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:15 AM \u2013 6:30 PM",
     "roadmap": {
       "steps": [
         "Inquiry",
@@ -747,15 +761,15 @@ window.BOOKING_DATA = {
       },
       {
         "k": "Activities",
-        "v": "Citizen Science & Fish Identification, Coral Nursery Lesson at MOTE, Snorkel Prep and Field Journal, Mangrove Kayak Tour, Lionfish Lesson & Dissection, Coral Reef Boat Snorkel, Ecology Hike and Plankton Lab, and Night Activity: Human Impact Skits"
+        "v": "Citizen Science & Fish Identification, Coral Nursery Lesson at MOTE, Snorkel Prep and Field Journal, Mangrove Kayak Tour, Lionfish Lesson & Dissection, Coral Reef Snorkel with Fish ID, Ecology Hike and Plankton Lab, and Night Activity: Human Impact Skits"
       },
       {
         "k": "Location & hours",
-        "v": "Key Largo, Florida, Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM"
+        "v": "Key Largo, Florida, Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:15 AM \u2013 6:30 PM"
       },
       {
         "k": "Estimated total",
-        "v": "$28,593.60"
+        "v": "$30,425.85"
       },
       {
         "k": "Not included",
@@ -793,7 +807,7 @@ window.BOOKING_DATA = {
       },
       {
         "k": "Program Hours",
-        "v": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM"
+        "v": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:15 AM \u2013 6:30 PM"
       },
       {
         "k": "Location",
@@ -884,7 +898,7 @@ window.BOOKING_DATA = {
             "tag": "Break",
             "title": "Bus Transfer",
             "description": "Travel on your group's own school bus between program sites, about 15 minutes, arranged by your school.",
-            "when": "Cohort C: 12:00\u201312:15 PM \u00b7 Cohort A: 12:30\u201312:45 PM \u00b7 Cohort B: 1:00\u20131:15 PM \u00b7 Cohorts B & C: 3:45\u20134:00 PM \u00b7 Cohort A: 5:30\u20135:45 PM \u00b7 Cohorts B & C: 6:00\u20136:15 PM",
+            "when": "Cohort C: 12:00\u201312:15 PM \u00b7 Cohort B: 1:00\u20131:15 PM \u00b7 Cohort A: 2:30\u20132:45 PM \u00b7 Cohorts B & C: 3:45\u20134:00 PM \u00b7 Cohort A: 5:30\u20135:45 PM \u00b7 Cohorts B & C: 6:00\u20136:15 PM",
             "color": 3,
             "location": "School bus"
           },
@@ -902,9 +916,9 @@ window.BOOKING_DATA = {
             "tag": "Education",
             "title": "Snorkel Prep and Field Journal",
             "description": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
-            "when": "Cohort A: 12:45\u20132:45 PM \u00b7 Cohort B: 5:30\u20136:00 PM",
-            "color": 5,
-            "location": "Pennekamp"
+            "when": "Cohort A: 12:30\u20132:30 PM \u00b7 Cohort B: 5:30\u20136:00 PM",
+            "color": 1,
+            "location": "REEF Ocean Exploration Center"
           },
           {
             "station": "kyk-check",
@@ -939,17 +953,17 @@ window.BOOKING_DATA = {
             "title": "Snorkel Check-In",
             "description": "Check in with the snorkel charter, get fitted for snorkel gear, and hear the safety briefing before boarding.",
             "when": "Cohort A: 2:45\u20133:00 PM",
-            "color": 5,
-            "location": "Pennekamp snorkel charter"
+            "color": 3,
+            "location": "Silent World Dive Center, 51 Garden Cove Drive, Key Largo, FL 33037"
           },
           {
             "station": "snorkel",
             "tag": "Field Experience",
-            "title": "Coral Reef Boat Snorkel",
+            "title": "Coral Reef Snorkel with Fish ID",
             "description": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
             "when": "Cohort A: 3:00\u20135:30 PM",
-            "color": 5,
-            "location": "Pennekamp snorkel charter"
+            "color": 4,
+            "location": "Silent World Dive Center, 51 Garden Cove Drive, Key Largo, FL 33037"
           },
           {
             "station": "beach",
@@ -1016,7 +1030,7 @@ window.BOOKING_DATA = {
             "tag": "Break",
             "title": "Bus Transfer",
             "description": "Travel on your group's own school bus between program sites, about 15 minutes, arranged by your school.",
-            "when": "Cohort B: 8:45\u20139:00 AM \u00b7 Cohorts A & C: 9:00\u20139:15 AM \u00b7 Cohort A: 10:45\u201311:00 AM \u00b7 Cohorts B & C: 11:45 AM\u201312:00 PM \u00b7 Cohort C: 12:30\u201312:45 PM \u00b7 Cohort B: 12:45\u20131:00 PM \u00b7 Cohort A: 1:00\u20131:15 PM \u00b7 Cohort B: 2:30\u20132:45 PM",
+            "when": "Cohort B: 8:00\u20138:15 AM \u00b7 Cohorts A & C: 9:00\u20139:15 AM \u00b7 Cohort A: 10:45\u201311:00 AM \u00b7 Cohort B: 11:30\u201311:45 AM \u00b7 Cohort C: 11:45 AM\u201312:00 PM \u00b7 Cohort B: 12:30\u201312:45 PM \u00b7 Cohort A: 1:00\u20131:15 PM \u00b7 Cohort C: 2:00\u20132:15 PM \u00b7 Cohort B: 2:15\u20132:30 PM \u00b7 Cohort C: 5:00\u20135:15 PM",
             "color": 3,
             "location": "School bus"
           },
@@ -1025,27 +1039,27 @@ window.BOOKING_DATA = {
             "tag": "Education",
             "title": "Snorkel Check-In",
             "description": "Check in with the snorkel charter, get fitted for snorkel gear, and hear the safety briefing before boarding.",
-            "when": "Cohort B: 9:00\u20139:15 AM \u00b7 Cohort C: 2:15\u20132:30 PM",
-            "color": 5,
-            "location": "Pennekamp snorkel charter"
+            "when": "Cohort B: 8:15\u20138:30 AM \u00b7 Cohort C: 2:15\u20132:30 PM",
+            "color": 3,
+            "location": "Silent World Dive Center, 51 Garden Cove Drive, Key Largo, FL 33037"
+          },
+          {
+            "station": "snorkel",
+            "tag": "Field Experience",
+            "title": "Coral Reef Snorkel with Fish ID",
+            "description": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
+            "when": "Cohort B: 8:30\u201311:30 AM \u00b7 Cohort C: 2:30\u20135:00 PM",
+            "color": 4,
+            "location": "Silent World Dive Center, 51 Garden Cove Drive, Key Largo, FL 33037"
           },
           {
             "station": "mote",
             "tag": "Field Experience",
             "title": "Coral Nursery Lesson at MOTE",
             "description": "Students visit the MOTE coral nursery for a 45-minute lesson on how corals are grown and restored, followed by a 45-minute guided nursery tour showing how nursery work helps Florida Keys reefs recover.",
-            "when": "Cohort A: 9:15\u201310:45 AM \u00b7 Cohort B: 1:00\u20132:30 PM",
+            "when": "Cohort A: 9:15\u201310:45 AM \u00b7 Cohort B: 12:45\u20132:15 PM",
             "color": 3,
             "location": "MOTE Coral Nursery"
-          },
-          {
-            "station": "snorkel",
-            "tag": "Field Experience",
-            "title": "Coral Reef Boat Snorkel",
-            "description": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
-            "when": "Cohort B: 9:15\u201311:45 AM \u00b7 Cohort C: 2:30\u20135:00 PM",
-            "color": 5,
-            "location": "Pennekamp snorkel charter"
           },
           {
             "station": "kyk-check",
@@ -1088,7 +1102,7 @@ window.BOOKING_DATA = {
             "tag": "Break",
             "title": "Transition",
             "description": "Time to wash up, use the restrooms, and get ready for the next block.",
-            "when": "Cohort B: 12:00\u201312:15 PM",
+            "when": "Cohort B: 11:45 AM\u201312:00 PM \u00b7 Cohort C: 12:00\u201312:15 PM",
             "color": 1,
             "location": "REEF Ocean Exploration Center"
           },
@@ -1097,7 +1111,7 @@ window.BOOKING_DATA = {
             "tag": "Break",
             "title": "Lunch at REEF",
             "description": "Lunch at REEF's Ocean Exploration Center, arranged by your school.",
-            "when": "Cohort C: 12:00\u201312:30 PM \u00b7 Cohort B: 12:15\u201312:45 PM \u00b7 Cohort A: 12:30\u20131:00 PM",
+            "when": "Cohort B: 12:00\u201312:30 PM \u00b7 Cohort C: 12:15\u201312:45 PM \u00b7 Cohort A: 12:30\u20131:00 PM",
             "color": 1,
             "location": "REEF Ocean Exploration Center"
           },
@@ -1106,16 +1120,16 @@ window.BOOKING_DATA = {
             "tag": "Education",
             "title": "Snorkel Prep and Field Journal",
             "description": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
-            "when": "Cohort C: 12:45\u20132:15 PM",
-            "color": 5,
-            "location": "Pennekamp"
+            "when": "Cohort C: 12:45\u20132:00 PM",
+            "color": 1,
+            "location": "REEF Ocean Exploration Center"
           },
           {
             "station": "ecology",
             "tag": "Education",
             "title": "Ecology Hike and Plankton Lab",
             "description": "A REEF educator-led hike at Pennekamp on how reef, seagrass, and mangrove communities work and how the species within them depend on one another, followed by a plankton lab: students collect plankton samples and examine them under microscopes.",
-            "when": "Cohort B: 2:45\u20134:45 PM \u00b7 Cohort A: 3:45\u20135:45 PM",
+            "when": "Cohort B: 2:30\u20134:30 PM \u00b7 Cohort A: 3:45\u20135:45 PM",
             "color": 5,
             "location": "Pennekamp"
           },
@@ -1124,7 +1138,7 @@ window.BOOKING_DATA = {
             "tag": "Education",
             "title": "Rinse Off and Field Journal",
             "description": "Rinse off at the park showers, then write up the day's observations in your field journal before dinner.",
-            "when": "Cohort B: 4:45\u20135:45 PM \u00b7 Cohort C: 5:00\u20135:45 PM",
+            "when": "Cohort B: 4:30\u20135:45 PM \u00b7 Cohort C: 5:15\u20135:45 PM",
             "color": 5,
             "location": "Pennekamp beach and showers"
           },
@@ -1154,7 +1168,7 @@ window.BOOKING_DATA = {
           "Fish identification and citizen science through REEF's Volunteer Fish Survey Project",
           "An invasive species lesson with a lionfish dissection, and a coral reef and marine ecology lesson",
           "A coral nursery lesson at MOTE",
-          "A coral reef boat snorkel with fish surveys on a Pennekamp snorkel charter, with snorkeling gear provided",
+          "A Coral Reef Snorkel with Fish ID with Silent World Dive Center in Key Largo, with snorkeling gear provided",
           "A mangrove kayak tour at Pennekamp",
           "Park entrance fees for your group",
           "Instructional materials and REEF survey supplies for every student"
@@ -1176,12 +1190,12 @@ window.BOOKING_DATA = {
     "pricing": {
       "tileTotal": {
         "label": "Estimated Total",
-        "num": "$28,593.60",
+        "num": "$30,425.85",
         "unit": "for 90 students and 10 chaperones"
       },
       "tileRate": {
         "label": "Per Student",
-        "num": "$317.71",
+        "num": "$338.07",
         "unit": "per student for the full Expedition"
       },
       "tileChaperones": {
@@ -1197,11 +1211,12 @@ window.BOOKING_DATA = {
           "Each additional chaperone beyond the complimentary spaces pays the full per-participant package price, the same as a student."
         ]
       },
-      "estimatedTotal": "$28,593.60",
-      "estimatedTotalNote": "<strong>$28,593.60</strong> is your estimated total, based on the details below. It includes REEF's program fees and every item listed under What's Included. If anything below changes, REEF will send a revised proposal with an updated total.",
+      "estimatedTotal": "$30,425.85",
+      "estimatedTotalNote": "<strong>$30,425.85</strong> is your estimated total, based on the details below. It includes REEF's program fees and every item listed under What's Included. If anything below changes, REEF will send a revised proposal with an updated total.",
       "assumptions": [
         "About 90 students and 10 chaperones; all 10 chaperone spaces are included at no charge",
         "Program dates are April 15 and 16, 2027",
+        "Day 1 arrival at 10:30 AM is flexible. Let us know when your buses expect to arrive and we will adjust the first block",
         "REEF provides programming at REEF's Ocean Exploration Center, the MOTE coral nursery, and John Pennekamp Coral Reef State Park, including a night activity on Day 1; see the Schedule and Rotation for times",
         "Your group rotates in three cohorts; the schedule below shows each cohort's day",
         "Your school plans and arranges all transportation, meals, and overnight lodging",
@@ -1216,7 +1231,7 @@ window.BOOKING_DATA = {
     "share": {
       "status": "proposal",
       "statusLabel": "Proposal",
-      "version": "v8",
+      "version": "v9",
       "lastUpdated": "Dec 11, 2026",
       "needs": [
         {

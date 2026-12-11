@@ -8,12 +8,12 @@ window.BOOKING_DATA = {
   "view": {
     "status": "proposal",
     "statusLabel": "Proposal",
-    "version": "v8",
+    "version": "v9",
     "lastUpdated": "Dec 11, 2026",
     "photo": null,
     "orgName": "The Benjamin School",
     "dateLine": "April 15\u201316, 2027",
-    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 9:00 AM \u2013 6:30 PM",
+    "hours": "Day 1: 10:30 AM \u2013 9:00 PM; Day 2: 8:15 AM \u2013 6:30 PM",
     "programName": "Florida Keys Ocean Explorers Expedition",
     "summary": "A two-day marine science program for 90 students in Key Largo, organized into three cohorts that rotate through fish identification, a lionfish lesson, kayaking, snorkeling, an ecology hike and a coral nursery visit at REEF's Ocean Exploration Center, the MOTE Coral Nursery and Pennekamp Coral Reef State Park, with a whole-group night activity on Day 1.",
     "scheduleDraft": false,
@@ -35,7 +35,7 @@ window.BOOKING_DATA = {
       {
         "title": "Snorkel Prep and Field Journal",
         "text": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
-        "color": 5
+        "color": 1
       },
       {
         "title": "Kayak Check-In",
@@ -55,12 +55,12 @@ window.BOOKING_DATA = {
       {
         "title": "Snorkel Check-In",
         "text": "Check in with the snorkel charter, get fitted for snorkel gear, and hear the safety briefing before boarding.",
-        "color": 5
+        "color": 3
       },
       {
-        "title": "Coral Reef Boat Snorkel",
+        "title": "Coral Reef Snorkel with Fish ID",
         "text": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
-        "color": 5
+        "color": 4
       },
       {
         "title": "Rinse Off",
@@ -80,17 +80,17 @@ window.BOOKING_DATA = {
       {
         "title": "Snorkel Check-In",
         "text": "Check in with the snorkel charter, get fitted for snorkel gear, and hear the safety briefing before boarding.",
-        "color": 5
+        "color": 3
+      },
+      {
+        "title": "Coral Reef Snorkel with Fish ID",
+        "text": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
+        "color": 4
       },
       {
         "title": "Coral Nursery Lesson at MOTE",
         "text": "Students visit the MOTE coral nursery for a 45-minute lesson on how corals are grown and restored, followed by a 45-minute guided nursery tour showing how nursery work helps Florida Keys reefs recover.",
         "color": 3
-      },
-      {
-        "title": "Coral Reef Boat Snorkel",
-        "text": "Students travel by boat to snorkel the Florida Keys' coral reef, practice fish identification, and collect observations that connect to REEF's Volunteer Fish Survey Project.",
-        "color": 5
       },
       {
         "title": "Kayak Check-In",
@@ -115,7 +115,7 @@ window.BOOKING_DATA = {
       {
         "title": "Snorkel Prep and Field Journal",
         "text": "Get ready for the snorkel trip: review snorkel skills, safety and the reef fish to look for, and record observations in your field journal.",
-        "color": 5
+        "color": 1
       },
       {
         "title": "Ecology Hike and Plankton Lab",
