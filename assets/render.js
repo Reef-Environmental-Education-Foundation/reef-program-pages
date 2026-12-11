@@ -1362,24 +1362,53 @@
     return rot.cohortSizeLabel || "";
   }
 
+  // 2026-12-11: transportation blocks (bus transfers) are grey on the schedule grid for the
+  // bookings listed here (Benjamin School). Other schools keep the colour-by-station look.
+  const GREY_TRANSPORT_RECORDS = ["recXmG8ySdXrgmj85"];
+  function greyTransportOn(rot) {
+    if (rot && rot.greyTransport === true) return true;
+    const d = (typeof window !== "undefined" && window.BOOKING_DATA) || null;
+    const id = d && d.meta && d.meta.generatedFrom;
+    return !!id && GREY_TRANSPORT_RECORDS.indexOf(id) !== -1;
+  }
+  function isTransportStation(st) {
+    if (!st) return false;
+    return st.id === "bus" || /\b(bus transfer|transportation|transport)\b/i.test(st.name || "");
+  }
+  function stationSwatchClass(st) {
+    return (greyTransportOn() && isTransportStation(st)) ? "rot-transport" : "rot-c" + (st.color % 6);
+  }
+
+  // Short blocks (30 minutes or less) print the time on two lines ("12:15–" / "12:30 PM") so it
+  // fits inside a narrow block instead of being clipped.
+  function stackedRange(s, e) {
+    const sa = s < 720 ? "AM" : "PM", ea = e < 720 ? "AM" : "PM";
+    return [(sa === ea ? clockLabel(s) : clockLabel(s, true)) + "–", clockLabel(e, true)];
+  }
+
   function rotationCellContent(it, compact) {
     if (it.settle) return [el("span", { class: "rc-name" }, [it.label])];
     const name = compact ? (it.st.short || it.st.name) : (((it.ve || it.e) - (it.vs || it.s)) >= 60 ? it.st.name : (it.st.short || it.st.name));
+    const dur = it.e - it.s;
+    const time = dur <= 30
+      ? el("span", { class: "rc-time rc-time-stack mono" }, stackedRange(it.s, it.e).map(function (t) { return el("span", { class: "rc-t" }, [t]); }))
+      : el("span", { class: "rc-time mono" }, [rangeLabel(it.s, it.e)]);
     return [
       el("span", { class: "rc-name" }, [name]),
-      el("span", { class: "rc-time mono" }, [rangeLabel(it.s, it.e)]),
+      time,
       (!compact && it.st.location && ((it.ve || it.e) - (it.vs || it.s)) >= 60) ? el("span", { class: "rc-loc" }, [it.st.location]) : null,
     ];
   }
 
   function rotationCellClass(it) {
     if (it.settle) return "rot-cell rot-settle " + (it.color === null || it.color === undefined ? "rot-neutral" : "rot-c" + (it.color % 6));
+    if (greyTransportOn() && isTransportStation(it.st)) return "rot-cell rot-transport";
     return "rot-cell rot-c" + (it.st.color % 6);
   }
 
   function rotationDesktop(rot, M) {
     const hasDep = !!rot.departure;
-    const cols = "var(--rot-label) repeat(" + M.n + ", minmax(0,1fr))" + (hasDep ? " var(--rot-dep)" : "");
+    const cols = "var(--rot-label) repeat(" + M.n + ", minmax(var(--rot-col-min),1fr))" + (hasDep ? " var(--rot-dep)" : "");
     const grid = el("div", { class: "rot-grid rot-desktop", style: "grid-template-columns:" + cols + ";", role: "img",
       "aria-label": "Rotation schedule: " + M.cohorts.length + " cohorts from " + clockLabel(M.start, true) + " to " + clockLabel(M.end, true) + ". A text version follows." });
     grid.appendChild(el("div", { class: "rot-corner", style: "grid-row:1;grid-column:1;" }, ["Cohort"]));
@@ -1461,7 +1490,7 @@
     return el("ul", { class: "rot-legend", "aria-label": "Activities and locations" }, (rot.stations || []).map(function (st) {
       const s = M.stations[st.id];
       return el("li", {}, [
-        el("span", { class: "rot-swatch rot-c" + (s.color % 6) }),
+        el("span", { class: "rot-swatch " + stationSwatchClass(s) }),
         el("span", { class: "lg-name" }, [s.name]),
         s.location ? el("span", { class: "lg-loc" }, [s.location]) : null,
       ]);

@@ -1029,7 +1029,7 @@ li{margin:0;}
   --rot-4-bg:#E9E1F5; --rot-4-edge:#7B5EA7; --rot-4-ink:#3F2A66;
   --rot-5-bg:#DDEFD9; --rot-5-edge:#4F9A45; --rot-5-ink:#25531F;
   
-  --rot-label:108px; --rot-dep:74px; --rot-time:58px; --rot-slot-h:22px;
+  --rot-label:108px; --rot-dep:74px; --rot-time:58px; --rot-slot-h:48px; --rot-col-min:60px;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]) .proposal-shell{
@@ -1341,3 +1341,27 @@ li{margin:0;}
   .photo-band img{height:auto;max-height:55mm;object-fit:cover;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
   .contact-rows-card{break-inside:avoid;}
 }
+
+/* 2026-12-11: schedule grid readability. Bigger blocks, a time on every block (short blocks stack
+   it on two lines), grey transportation blocks, and a sideways-scrolling desktop grid so 15-minute
+   blocks get real width instead of being squeezed. */
+.proposal-shell .rot-transport{--c-bg:#E6E8EB;--c-edge:#8A949E;--c-ink:#2F3A44;}
+.proposal-shell .rot-transport .rc-name{font-weight:700;}
+.proposal-shell .rot-frame{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.proposal-shell .rot-cell{min-height:84px;}
+.proposal-shell .rc-name{font-size:13.5px;}
+.proposal-shell .rc-time{font-size:11.5px;}
+.proposal-shell .rot-cell.is-narrow{padding:5px 3px 5px 5px;gap:1px;}
+.proposal-shell .rot-cell.is-narrow .rc-name{font-size:10.5px;line-height:1.15;overflow-wrap:break-word;}
+.proposal-shell .rot-cell.is-narrow .rc-time{font-size:10px;}
+.proposal-shell .rc-time-stack .rc-t{display:block;white-space:nowrap;}
+@media (max-width:899px){
+  .proposal-shell .rot-cell{min-height:0;}
+  .proposal-shell .rc-name{font-size:12px;}
+  .proposal-shell .rc-time{font-size:10.5px;}
+  .proposal-shell .rot-cell.is-narrow .rc-name,.proposal-shell .rot-cell .rc-name{overflow-wrap:anywhere;}
+  .proposal-shell .rot-frame{overflow-x:visible;}
+  .proposal-shell .rc-time-stack .rc-t{display:inline;}
+}
+.audience-shell .rot-transport{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+@media print{ .proposal-shell .rot-frame{overflow:visible;} }
