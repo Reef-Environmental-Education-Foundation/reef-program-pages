@@ -1029,7 +1029,7 @@ li{margin:0;}
   --rot-4-bg:#E9E1F5; --rot-4-edge:#7B5EA7; --rot-4-ink:#3F2A66;
   --rot-5-bg:#DDEFD9; --rot-5-edge:#4F9A45; --rot-5-ink:#25531F;
   
-  --rot-label:108px; --rot-dep:74px; --rot-time:58px; --rot-slot-h:48px; --rot-col-min:60px;
+  --rot-label:108px; --rot-dep:74px; --rot-time:58px; --rot-slot-h:58px; --rot-col-min:66px;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]) .proposal-shell{
@@ -1365,3 +1365,4 @@ li{margin:0;}
 }
 .audience-shell .rot-transport{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
 @media print{ .proposal-shell .rot-frame{overflow:visible;} }
+@media (max-width:899px){ .proposal-shell .rot-cell{padding:3px 6px;} }
