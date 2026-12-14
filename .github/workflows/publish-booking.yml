@@ -111,15 +111,38 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          url=$(gh workflow run deploy.yml --ref main 2>&1 | grep -o 'https://[^ ]*/runs/[0-9]*' | tail -1 || true)
-          if [ -n "$url" ]; then
-            id="${url##*/}"
-          else
-            sleep 20
-            id=$(gh run list --workflow deploy.yml --limit 1 --json databaseId -q '.[0].databaseId')
-          fi
-          echo "Watching deploy run $id"
-          gh run watch "$id" --exit-status
+          # Two transient GitHub problems made good publishes report as failed
+          # (2026-12-11): the new deploy run returned 404 for a moment, and
+          # "Deploy to GitHub Pages" could not find its own upload. So wait for
+          # the run to be visible, and dispatch the deploy up to 3 times.
+          for attempt in 1 2 3; do
+            id=""
+            if out=$(gh workflow run deploy.yml --ref main 2>&1); then
+              url=$(printf '%s\n' "$out" | grep -o 'https://[^ ]*/runs/[0-9]*' | tail -1 || true)
+              id="${url##*/}"
+              if [ -z "$id" ]; then
+                sleep 20
+                id=$(gh run list --workflow deploy.yml --event workflow_dispatch --limit 1 --json databaseId -q '.[0].databaseId' || true)
+              fi
+            else
+              echo "$out"
+            fi
+            if [ -n "$id" ]; then
+              for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
+                gh run view "$id" --json status >/dev/null 2>&1 && break
+                sleep 5
+              done
+              echo "Watching deploy run $id (attempt $attempt)"
+              gh run watch "$id" --exit-status && exit 0
+              # The watch itself can error while the deploy succeeds.
+              sleep 15
+              [ "$(gh run view "$id" --json conclusion -q .conclusion || true)" = "success" ] && exit 0
+            fi
+            echo "::warning::Deploy attempt $attempt did not succeed."
+            if [ "$attempt" -lt 3 ]; then sleep 30; fi
+          done
+          echo "::error::Pages deploy did not succeed after 3 attempts."
+          exit 1
 
       # Always runs, success or failure. Never fails the workflow.
       - name: Record the result on the Bookings record
