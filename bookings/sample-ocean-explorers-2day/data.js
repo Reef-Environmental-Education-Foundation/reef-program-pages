@@ -23,65 +23,57 @@ window.BOOKING_DATA = {
 
   meta: {
     sampleFlag: true,
+    sampleFlagText: "An example Ocean Explorers packet. Names, dates and times are illustrative; your REEF educator will build yours around your group.",
   },
 
   program: {
     name: "Florida Keys Marine Science Expedition",
     track: "Expedition",
-    groupName: "[Group / School Name]",
-    schoolOrg: "[Group / School Name]",
-    gradeLevel: "[Grade / Audience]",
-    groupSize: "[# Students / Chaperones]",
+    groupName: "Your School or Group",
+    schoolOrg: "Your School or Group",
+    gradeLevel: "Middle & High School",
+    groupSize: "Example: 30 students, 4 chaperones",
     location: "REEF Campus, Key Largo",
-    dates: { label: "Draft", range: "[Draft Date Range, 2026]" },
+    dates: { label: "Sample", range: "2 days, dates set with your group" },
   },
 
   contacts: {
-    educatorName: "[Educator / Group Leader]",
-    reefEducatorName: "[REEF Educator Name]",
+    educatorName: "Your group leader",
+    reefEducatorName: "REEF Ocean Explorers Team",
     reefPhone: "305-852-0030",
-    reefEmail: "info@REEF.org",
+    reefEmail: "explorers@REEF.org",
   },
 
   hero: {
     kicker: "OCEAN EXPLORERS\nEXPEDITION PACKET",
     eyebrowTag: "Florida Keys Marine Science Expedition",
     headline: "From Student to Scientist in Key Largo",
-    promise: "Turn the ocean into your classroom. Your students won't just study marine science — they become part of it.",
-    // Placeholder path — points at a real, non-people REEF photo (Caribbean
-    // Reef Shark, credit Jeffrey Haines) found in REEF's Dropbox at
-    // /Photos Videos/Fish and Invertebrate Algae Photos/TWA Region Fish
-    // Photos/CaribbeanReefShark_JeffreyHaines.jpg. This session couldn't
-    // pull the binary file into the build (no image-byte access to Dropbox
-    // from here) — save that file as assets/photos/hero-reef-shark.jpg in
-    // the repo and this path will pick it up automatically. Until then the
-    // hero renders its default navy/teal gradient (no broken image).
-    imageUrl: "../../assets/photos/hero-reef-shark.jpg",
-    imageCredit: "Photo: Jeffrey Haines / REEF",
+    promise: "Turn the ocean into your classroom. Your students won't just study marine science, they become part of it.",
+    imageUrl: "../../assets/photos/days.jpg", // shared REEF boat-snorkel photo, same file the real packets use
+
   },
 
   // Shown only while the agreement is genuinely awaiting the customer's
   // signature — remove or set show:false once it's Signed.
   actionNeeded: {
     show: true,
-    headline: "Your agreement is ready to sign",
-    detail: "Review and sign your Ocean Explorers agreement in Zoho Sign to lock in your dates.",
-    ctaText: "Review & Sign Agreement",
-    ctaUrl: "https://sign.zoho.com/reef-sample-agreement-link",
+    headline: "Ready to bring your group to the Keys?",
+    detail: "Tell us about your group and we will build your proposal and agreement.",
+    ctaText: "Book now",
+    ctaUrl: "https://www.REEF.org/explorers/expeditions-inquiry?source=sample-packet",
   },
 
   agreement: {
-    status: "Sent",
-    zohoSignUrl: "https://sign.zoho.com/reef-sample-agreement-link",
-    lastUpdated: "Sent Aug 28, 2026",
+    status: "Not Sent",
+    lastUpdated: "",
   },
 
   nextSteps: {
     items: [
-      "Review and sign your agreement in Zoho Sign (link above).",
-      "Return your group's signed waivers and health/medical forms.",
-      "Confirm final headcount with your REEF educator at least 2 weeks before arrival.",
-      "Reach out any time with questions before your expedition.",
+      "Book now: tell us your group size, ideal dates and interests.",
+      "Receive your custom proposal from REEF, with a schedule and pricing for your group.",
+      "Review and sign your agreement, then pay your deposit to lock in your dates.",
+      "Return signed waivers and health forms, and confirm final headcount with your REEF contact.",
     ],
   },
 
@@ -132,8 +124,8 @@ window.BOOKING_DATA = {
         {
           time: "4:00 PM",
           tag: "Wrap-Up",
-          title: "Return to campus & reflection",
-          description: "Group returns to the REEF Campus to rinse gear, log survey observations, and reflect on the day's dive into reef ecology.",
+          title: "Upload citizen science data & reflection",
+          description: "Regroup with REEF experts to review observations made that day and learn about how the database is used.",
         },
       ],
       studentsWill: [
@@ -141,7 +133,7 @@ window.BOOKING_DATA = {
         "Observe how reef habitat structure supports marine life.",
         "Connect field observations to REEF's citizen-science survey methods.",
       ],
-      bring: "mask, snorkel, fins, towel, reusable water bottle, reef-safe sun protection",
+      bring: "towel, reusable water bottle, reef-safe sun protection",
       note: "boat and water activities are weather- and water-condition dependent",
     },
     {
@@ -193,7 +185,6 @@ window.BOOKING_DATA = {
       {
         title: "Water Gear",
         items: [
-          { label: "Mask, snorkel, fins [from booking data]", level: "required" },
           { label: "Rash guard or swimsuit under clothing", level: "recommended" },
           { label: "Reef-safe sunscreen", level: "recommended" },
         ],
@@ -210,7 +201,7 @@ window.BOOKING_DATA = {
       {
         title: "Forms & Readiness",
         items: [
-          { label: "Signed waiver on file for each participant [confirm form name from booking data]", level: "required" },
+          { label: "Signed waiver on file for each participant", level: "required" },
           { label: "Medical/health form on file, including any allergies or accommodations", level: "required" },
           { label: "Any dive or snorkel certification requirements will be confirmed based on the activities included in your program" },
           { label: "Teacher/chaperone notes on group readiness, swimming comfort, or accommodations are welcome in advance" },
@@ -219,12 +210,21 @@ window.BOOKING_DATA = {
     ],
   },
 
+  whatStudentsWillDo: [
+    { verb: "Practice", text: "Practice fish identification in context, on the reef." },
+    { verb: "Observe", text: "Observe how reef habitat structure supports marine life." },
+    { verb: "Connect", text: "Connect field observations to REEF's citizen-science survey methods." },
+    { verb: "Explain", text: "Explain how mangrove and seagrass habitats support reef health." },
+    { verb: "Investigate", text: "Investigate an invasive species through hands-on dissection." },
+    { verb: "Connect", text: "Connect classroom conservation concepts to real field evidence." },
+  ],
+
   flexNote: "Final activities and timing may adjust for weather, water conditions, vendor availability, and group readiness. Your REEF educator will communicate any day-of changes to your group leader directly.",
 
   finalReminders: {
     arrivalTime: "",
     parking: "",
-    reefContact: "",
-    questionsEmail: "info@REEF.org",
+    reefContact: "REEF Ocean Explorers Team",
+    questionsEmail: "explorers@REEF.org",
   },
 };
