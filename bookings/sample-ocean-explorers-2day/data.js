@@ -60,7 +60,7 @@ window.BOOKING_DATA = {
     headline: "Ready to bring your group to the Keys?",
     detail: "Tell us about your group and we will build your proposal and agreement.",
     ctaText: "Book now",
-    ctaUrl: "https://www.REEF.org/explorers/expeditions-inquiry?source=sample-packet",
+    ctaUrl: "https://www.REEF.org/explorers/expeditions-inquiry",
   },
 
   agreement: {
