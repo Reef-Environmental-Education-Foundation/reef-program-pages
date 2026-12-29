@@ -135,10 +135,12 @@ class NoPublicContractTest(unittest.TestCase):
 
     def test_workflow_does_not_stage_contracts(self):
         wf = (Path(__file__).parent.parent / ".github" / "workflows" / "publish-booking.yml").read_text()
-        adds = [l.strip() for l in wf.splitlines() if l.strip().startswith("git add")]
-        self.assertTrue(adds)
-        for line in adds:
-            self.assertNotIn("contracts", line)
+        # Staging happens in publish_push.sh, which adds only the pathspec it is given.
+        self.assertIn('bash pipeline/publish_push.sh bookings/ "Publish booking package', wf)
+        self.assertFalse([l for l in wf.splitlines() if l.strip().startswith("git add")])
+        script = (Path(__file__).parent / "publish_push.sh").read_text()
+        adds = [l.strip() for l in script.splitlines() if l.strip().startswith("git add")]
+        self.assertEqual(adds, ["git add -- $pathspec"])
 
 
 class WritebackTest(unittest.TestCase):

@@ -82,24 +82,18 @@ jobs:
 
       - name: Commit generated files
         id: commit
+        env:
+          AIRTABLE_API_KEY: ${{ secrets.AIRTABLE_API_KEY }}
+          ASANA_API_KEY: ${{ secrets.ASANA_API_KEY }}
+          PAGES_BASE_URL: ${{ vars.PAGES_BASE_URL }}
         run: |
           git config user.name "REEF Booking Pipeline"
           git config user.email "actions@users.noreply.github.com"
           # contracts/ is deliberately not added: the site is public and a contract holds payment terms.
-          git add bookings/
-          if git diff --cached --quiet; then
-            echo "pushed=false" >> "$GITHUB_OUTPUT"
-          else
-            git commit -m "Publish booking package for $RECORD_ID"
-            # Other bookings may publish at the same time; rebase and retry.
-            ok=0
-            for i in 1 2 3; do
-              if git pull --rebase -q origin main && git push; then ok=1; break; fi
-              sleep $((i * 3))
-            done
-            [ "$ok" = 1 ] || { echo "::error::Could not push to main."; exit 1; }
-            echo "pushed=true" >> "$GITHUB_OUTPUT"
-          fi
+          # Other bookings may publish at the same time. The script rebases and
+          # retries, and regenerates if the rebase conflicts.
+          bash pipeline/publish_push.sh bookings/ "Publish booking package for $RECORD_ID" \
+            python pipeline/generate_booking_package.py "$RECORD_ID"
 
       # A push made with the workflow's own GITHUB_TOKEN does NOT trigger other
       # workflows, so deploy.yml is dispatched explicitly -- and then watched,

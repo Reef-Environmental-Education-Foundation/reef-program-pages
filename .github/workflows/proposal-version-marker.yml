@@ -46,16 +46,11 @@ jobs:
       - name: Commit and deploy
         env:
           GH_TOKEN: ${{ github.token }}
+          # Needed again if the marker has to be rewritten after a push conflict.
+          AIRTABLE_API_KEY: ${{ secrets.AIRTABLE_API_KEY }}
         run: |
           git config user.name "REEF Booking Pipeline"
           git config user.email "actions@users.noreply.github.com"
-          git add bookings/*/version.json
-          if git diff --cached --quiet; then echo "No change."; exit 0; fi
-          git commit -m "Mark proposal version changed for $RECORD_ID"
-          ok=0
-          for i in 1 2 3; do
-            if git pull --rebase -q origin main && git push; then ok=1; break; fi
-            sleep $((i * 3))
-          done
-          [ "$ok" = 1 ] || { echo "::error::Could not push to main."; exit 1; }
-          gh workflow run deploy.yml --ref main
+          bash pipeline/publish_push.sh 'bookings/*/version.json' "Mark proposal version changed for $RECORD_ID" \
+            python pipeline/write_version_marker.py "$RECORD_ID"
+          if grep -q '^pushed=true' "$GITHUB_OUTPUT"; then gh workflow run deploy.yml --ref main; fi
